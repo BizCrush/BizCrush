@@ -1,30 +1,30 @@
 {
-  "version": "0.3.67",
-  "notes": "Meeting playback now finds recordings in your linked drive before you press play. Online meetings and calls are backed up across devices, and manual backups continue in the background.",
-  "pub_date": "2026-11-26T16:08:58.992053+00:00",
+  "version": "0.3.68",
+  "notes": "Short phrases now stay together in live meeting captions. Translation-only captions follow the punctuation of the translated language. When both languages are shown, each translation stays with the original speech.",
+  "pub_date": "2026-11-29T06:47:29.833169+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDMrd3h4NjZvT0VLMlFocndha29jQVpWM0h3enRIUkZmRG5ub2l4S1lNKzhHS29DZXhKbWZUTnplRHNYMk40ZGZUamVMbkgyV0IrWXo2dlUvMmhZUXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzA4MzU5CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjY3X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjcKZk1BQkdwb2JIU1oxUlc1Tk1JczNUVUdYNlIwcEc2bnNjZ2I0VTRRK0F1cEd4Vk1GTC9rU1hKVCs3aHJBcGVpQlViM2Y0TUdLdmVvVnAxakdiSnVEREE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.67/BizCrush-Tauri_0.3.67_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdoMXdzUmw3M0VoN2pPRE5JeFN5WDQwNnZXR3RXN0MxUFNMcG94S0t1NTVpSVBETjBwaUozZ21OdFFIVHIwSW1GR1UrODRBSG1JTGdOQ0VLaWo2VUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTMzNzc5CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjY4X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjgKVWZLcW1WTndXRVY3bnlYdjNsekIzazlFbSt0OUp2c0MyTlUrQVlxQWx5L0VKMjJHdHBJUFBZS014SFRaOEJCUFRwNFZNY3JnNWxtaVMrbmNqSEcwQ3c9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.68/BizCrush-Tauri_0.3.68_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDF5YWhpNUtkQnI5L3FuNlVrTnMzZW0rVFl6dXRrc2ZQVkUyR1lBTjUwaDNaaHNJV1dVYlNNL05ZTUdubThJd0F4K0Voa2ZjOEEzdEZBOUVLcjBlSUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzA4NjI4CWZpbGU6Qml6Q3J1c2hfMC4zLjY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNjcKcElGWW11ODluMmV2ak55Y3lzSHZLR0JtWS9HQ0dEbGFxbTkxQWVXVk14R3l4WVlpMFdRenA5ZVFKSnBSWk9RNjlONUxRZU9JaFIvUnpGWW1NOE5RRGc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.67/BizCrush_0.3.67_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHpSVG83ektPMkJwd1Y2UHI5elpVK05pMFBTUWhQSHBoK3NIdEpyYThkUmhEWTJkai9TanZkQ2Y5dktaYjRZb0NCekFRdllDUlQ4bm4vc2cya0VzTEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM0ODI5CWZpbGU6Qml6Q3J1c2hfMC4zLjY4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNjgKV2xYMWdiR2EyTkZuclZGdXVjQWNUaFFXek5YNEc1ckkxdHJwZGV5N1dnaUxmc2psc3JqemEyWGNqOERab2ROZDJWY051MXNEZTBCSitTRTlyY1lUQ1E9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.68/BizCrush_0.3.68_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDdGMmM0cXhCUENLWU54YVBWMm05Y0F3bU13ZktXZVJ5aDFFa3luend4WlFYK1RvWVhOSDR0TGVJc2U1N1ZVUDdyRUZqUEduc1RaSW9INExhYng2SEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzA5MDEwCWZpbGU6Qml6Q3J1c2hfMC4zLjY3X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy42NwpUVWUwMmUrV0R3TEZ5NHhDM2pJYkxheWNNSFpmUU9lN21pbkdxVzVXN3pYRmRKbFI1aHFKSUQvYTQraCsxb0V5cUNUYWtFcjZXR082YTlQa1NRcTBEUT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.67/BizCrush_0.3.67_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdPYUtLT1hVMElETDlOZzZvVVpETzFzL2VMWXZnN1VjUmhWVVdzeml4U2hJK1AxRGVQcG8wYVdPWkowVURHSDd6ZnhxS1QxTEZiR0VVMDAyRWRTS3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM0NDM0CWZpbGU6Qml6Q3J1c2hfMC4zLjY4X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy42OApFUGNpam9iRTloWjFHcjZXR05TTWVNNjZYNVkxeFIyc0hxSmgwdndrNU5WTDY5RkVYNmIwOFBDS08vTUFEMnkxZGdWTnM3OTMwd0p5WDlmRVRmNm1CZz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.68/BizCrush_0.3.68_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "미팅을 열면 연결된 드라이브에서 녹음 파일을 먼저 확인합니다. 온라인 미팅과 통화 녹음 백업을 개선했으며, 지금 녹음 저장을 누르면 백그라운드에서 계속됩니다.",
-    "en": "Meeting playback now finds recordings in your linked drive before you press play. Online meetings and calls are backed up across devices, and manual backups continue in the background.",
-    "ja": "再生前に連携したドライブの録音を確認します。オンライン会議や通話録音のバックアップが複数端末に対応し、手動バックアップもバックグラウンドで続行します。",
-    "de": "Beim Öffnen eines Meetings werden Aufnahmen im verbundenen Laufwerk geprüft. Online-Meetings und Anrufe werden geräteübergreifend gesichert. Manuelle Sicherungen laufen im Hintergrund weiter.",
-    "es": "Al abrir una reunión se comprueban las grabaciones en la unidad vinculada. Mejoramos las copias de reuniones en línea y llamadas entre dispositivos. Las copias manuales continúan en segundo plano.",
-    "fr": "Les enregistrements du disque connecté sont détectés dès l’ouverture de la réunion. Les réunions en ligne et les appels sont sauvegardés sur plusieurs appareils. Les sauvegardes manuelles continuent en arrière-plan.",
-    "pt-BR": "As gravações no drive conectado são verificadas ao abrir a reunião. Melhoramos o backup de reuniões online e ligações entre dispositivos. Os backups manuais continuam em segundo plano.",
-    "ru": "При открытии встречи приложение проверяет записи на подключённом диске. Улучшено резервное копирование онлайн-встреч и звонков с разных устройств. Ручное копирование продолжается в фоне.",
-    "zh-CN": "打开会议时会检查已连接云盘中的录音。改进了在线会议和通话录音的多设备备份，手动备份也可在后台继续。"
+    "ko": "회의 중 짧은 발화를 한 문단으로 읽을 수 있습니다. 번역만 볼 때는 번역문의 구두점에 맞춰 문단이 나뉘고, 원문과 함께 볼 때는 같은 발화의 번역이 원문 아래에 표시됩니다.",
+    "en": "Short phrases now stay together in live meeting captions. Translation-only captions follow the punctuation of the translated language. When both languages are shown, each translation stays with the original speech.",
+    "ja": "会議のライブ字幕で短い発話が一つの段落にまとまります。翻訳のみの表示では翻訳文の句読点で段落が分かれ、原文と併記する場合は対応する翻訳が原文に続きます。",
+    "de": "Kurze Äußerungen bleiben in den Live-Untertiteln eines Meetings zusammen. Bei reiner Übersetzung bestimmen deren Satzzeichen die Absätze. In der zweisprachigen Ansicht steht die Übersetzung beim zugehörigen Original.",
+    "es": "Los subtítulos en directo agrupan las frases cortas. Al mostrar solo la traducción, los párrafos siguen su propia puntuación. En la vista bilingüe, cada traducción acompaña al texto original.",
+    "fr": "Les sous-titres en direct regroupent les phrases courtes. En traduction seule, les paragraphes suivent la ponctuation de la traduction. En affichage bilingue, chaque traduction accompagne le texte original.",
+    "pt-BR": "As legendas ao vivo agrupam falas curtas. Quando apenas a tradução é exibida, os parágrafos seguem a pontuação do texto traduzido. Na visualização bilíngue, cada tradução acompanha a fala original.",
+    "ru": "В субтитрах встречи короткие фразы объединяются в абзацы. В режиме перевода абзацы следуют пунктуации переведённого текста. При показе обоих языков перевод располагается рядом с исходной речью.",
+    "zh-CN": "会议实时字幕会将短句合并成段落。仅显示翻译时，字幕按译文的标点分段。双语显示时，同一句发言的译文跟随对应的原文。"
   }
 }
