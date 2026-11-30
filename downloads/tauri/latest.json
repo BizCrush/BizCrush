@@ -1,30 +1,30 @@
 {
-  "version": "0.3.69",
-  "notes": "Fixed an issue that could prevent account details from loading while you were signed in. The app now refreshes an expired sign-in token and retries the request.",
-  "pub_date": "2026-11-30T02:50:23.825660+00:00",
+  "version": "0.3.70",
+  "notes": "The desktop app now uses the mobile app’s colors and typography. Select tags beside the meeting list heading, scroll through meeting types horizontally, and find keywords first in the context and keywords view.",
+  "pub_date": "2026-11-30T05:48:53.816401+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDQ0RnJ0MU5UdGxQbCt4d0R2alFwbUlRY2szQ3ZkSWRKOXlzMkh0RGhtR1VCUnRSa1RHcC9lUGZsNGZZY1k4cUptaTduQklXbVRnQjBhbnZZSFZubGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA1NzM3CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjY5X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjkKWndhK3AyMHQ0TXFZT2NyYkgraStXK3N4TnYxaUZKZUczMEc1b0lSTmVQQTBtWjZYTnpsZUFOOXZzclkrZWc0UXlhdExESERidFVrY05HSkNVM244Q0E9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.69/BizCrush-Tauri_0.3.69_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC8xV2RPQ0dRQ2U0NENhWFNkRldrWlBvMEdNbkgyWjU5S3NSZEI1L3gxRzlFSHZrNVgvOHZZbGtjM3V2bE1acGFuVzFkcEI1V1VmWTczWEJtaHJMd0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE2ODQwCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjcwX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzAKWXhqdElrOGJ4bVhSWHBoVjFKUUhEWUkrWXVoSWlxc1RPbnJuMmxra2RKRVl5VUhuSHlsUEszT1ZreGJBL1hjcHpVdTROdFVJU3BIR1VuWUZNWUdERFE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.70/BizCrush-Tauri_0.3.70_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDlaUGc1aXBmZzRMZEQ1RWlmeGtyaCtqTHY2SFZZcTdLTllJUHFYM0xJYWhSNTcveGh1WnZYVVN1Wk1IS3NpaEF3bHc0bDlqM25wcVJKSUhTVnJaVkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA3MDA0CWZpbGU6Qml6Q3J1c2hfMC4zLjY5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNjkKUUk5TDMxNW45Y2k4WTAyTnBIVDlNNXVGNm5ReTFpcGNCcHNaZktoV2dCWHBENE8yQXRXY3pMUW1PN1B5QXdjQ2RJcVNtUWpOdWhRUiswVTlYdnUyQkE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.69/BizCrush_0.3.69_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdreXIvays4ZzBhaHhFZktlQXNBR2hENjB1ckg2RWRVR3JNVmNJOVB3Vm5RUkJXZXdIa1BIdXlJelA4T2ZOQjdCcnFFVW4veFV6UmFjYllIOE9hNVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE3Mjc5CWZpbGU6Qml6Q3J1c2hfMC4zLjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzAKTFRjWmNWbHc3WnBMRmFYVHc0dFFYbWU0SGZhdFp1OWRpOXNZY29aRllobUhJVVZrVmoyQ2NSbktrZm5jd2N0bjVGSHZOSGZic09aUGZGemlTS3ZRQkE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.70/BizCrush_0.3.70_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDJCdTBQWFA4U1ZBRW5EM2xSWHVnY095dHBjRisvaE93THJtNFE4c3krblJOOGVGMEhGaEtrRHBna25QMzRDY0E4ZGpYOVRjZ1E0OGdjVUJMMFRhV1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA2NTU5CWZpbGU6Qml6Q3J1c2hfMC4zLjY5X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy42OQpLNDg0VlArT1NjWEtkZTZDU3ptazU2TDErV0dhWmpmVVlxeWVBNVZKYTl3bGY1VUlwSXNiUnJCb01JWUlNMXhtb0plOTlHNEdHd2NMWXV0ZEtkdExEUT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.69/BizCrush_0.3.69_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBic0txbnA3a0FSVGpYSGxIRGJVTnRWdHFhT1dzZHlTSWhaWFNyZ0tJUEp6RmRYV0EvOGp6bWxVeUZwYmVSNTQyRTAvR1NWWWx2SjF0NkdGRWI4c0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE3NzA4CWZpbGU6Qml6Q3J1c2hfMC4zLjcwX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43MApZdUpwTE0xY2dkSHhzOEdydU8vcWloUnRwT2ZVMldvbzRtK2c2RTRVa0NPZE5DOHRma1ZjMktkY05pMVNyNkdIbG83Sk5tQ250UDdjbUwyQUZTVnBEQT09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.70/BizCrush_0.3.70_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "로그인한 상태에서도 계정 정보를 불러오지 못하던 오류를 수정했습니다. 인증이 만료되면 앱이 자동으로 갱신한 뒤 다시 조회합니다.",
-    "en": "Fixed an issue that could prevent account details from loading while you were signed in. The app now refreshes an expired sign-in token and retries the request.",
-    "ja": "ログイン中にアカウント情報を読み込めないことがある問題を修正しました。認証の有効期限が切れると、アプリが自動で更新して再び読み込みます。",
-    "de": "Ein Problem wurde behoben, durch das Kontodaten trotz Anmeldung manchmal nicht geladen wurden. Die App erneuert abgelaufene Anmeldetokens und lädt die Daten erneut.",
-    "es": "Corregimos un error que a veces impedía cargar los datos de la cuenta con la sesión iniciada. La aplicación renueva las credenciales caducadas y vuelve a cargar los datos.",
-    "fr": "Nous avons corrigé un problème qui empêchait parfois le chargement des informations du compte même après la connexion. L’application renouvelle automatiquement les identifiants expirés et recharge les données.",
-    "pt-BR": "Corrigimos um problema que às vezes impedia o carregamento dos dados da conta mesmo com a sessão iniciada. O app renova a credencial expirada e tenta carregar os dados novamente.",
-    "ru": "Исправлена ошибка, из-за которой после входа иногда не загружались данные аккаунта. Теперь приложение автоматически обновляет токен с истекшим сроком действия и повторяет запрос.",
-    "zh-CN": "修复了已登录时有时无法加载账户信息的问题。登录凭据过期后，应用会自动刷新并重新加载账户信息。"
+    "ko": "PC 화면의 색상과 글꼴을 모바일 앱에 맞췄습니다. 회의 목록 제목 옆에서 태그를 선택하고, 회의 유형을 가로로 스크롤할 수 있습니다. ‘컨텍스트, 키워드’에서는 키워드가 맨 위에 표시됩니다.",
+    "en": "The desktop app now uses the mobile app’s colors and typography. Select tags beside the meeting list heading, scroll through meeting types horizontally, and find keywords first in the context and keywords view.",
+    "ja": "PC版の配色とフォントをモバイルアプリに合わせました。会議一覧の見出しの横でタグを選択でき、会議の種類は横にスクロールできます。コンテキストとキーワードの画面では、キーワードを最初に表示します。",
+    "de": "Farben und Schrift der Desktop-App entsprechen jetzt der mobilen App. Tags lassen sich neben der Überschrift der Besprechungsliste auswählen. Die Besprechungstypen können horizontal durchgescrollt werden. In der Ansicht für Kontext und Schlüsselwörter stehen die Schlüsselwörter ganz oben.",
+    "es": "La aplicación de escritorio ahora usa los colores y la tipografía de la aplicación móvil. Puedes elegir etiquetas junto al título de la lista de reuniones y desplazarte horizontalmente por los tipos de reunión. Las palabras clave aparecen primero en la vista de contexto y palabras clave.",
+    "fr": "L’application de bureau reprend les couleurs et la typographie de l’application mobile. Les étiquettes se sélectionnent à côté du titre de la liste des réunions et les types de réunion défilent horizontalement. Les mots-clés apparaissent en premier dans la vue du contexte et des mots-clés.",
+    "pt-BR": "O app para computador agora usa as cores e a tipografia do app móvel. Escolha tags ao lado do título da lista de reuniões e role horizontalmente pelos tipos de reunião. As palavras-chave aparecem no topo da tela de contexto e palavras-chave.",
+    "ru": "Цвета и шрифты в настольном приложении теперь такие же, как в мобильном. Теги можно выбрать рядом с заголовком списка встреч, а типы встреч — прокручивать по горизонтали. В разделе контекста и ключевых слов первыми отображаются ключевые слова.",
+    "zh-CN": "桌面版的配色和字体已与移动版统一。现在可以在会议列表标题旁选择标签，横向滚动查看会议类型。在上下文和关键词页面中，关键词显示在最上方。"
   }
 }
