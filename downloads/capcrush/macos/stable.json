@@ -1,16 +1,16 @@
 {
-  "version": "1.1.4",
-  "build": 7,
+  "version": "1.1.5",
+  "build": 8,
   "channel": "macos-stable",
-  "notes": "실시간 자막에서 화자가 바뀌면 새 줄에 화자 번호가 표시됩니다. 화자 분리는 기본으로 켜져 있으며 설정에서 끌 수 있습니다.\n\nLive captions show a speaker number on a new line when the speaker changes. Speaker separation is enabled by default and can be turned off in Settings.\n",
+  "notes": "Watch live captions with a friend on Mac and Windows. Share an invitation from your caption window, or paste a friend’s link to follow their subtitles in a floating window. Watching uses the host’s caption time.\n\nMac과 Windows에서도 친구와 실시간 자막을 같이 볼 수 있어요. 자막 창에서 친구를 초대하거나, 받은 링크를 붙여넣어 영상 위에 자막을 띄우세요. 함께 볼 때는 방장의 자막 시간을 사용해요.\n",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.4/CapCrush_1.1.4_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVXpPckYxa3pBMHVDQXFoTU1kZUwzUW5wbHFKV3NydTJ3K0ZSaCtWZzRkZ0pkTFR3UEM5TkNJMWFqcGNPSjg2UmJGaEZsK0lFbEZzWnNwTG9XMmFRcEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTc3Nzc3CWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS40Clpmb1hhZFdTSmJWS0xuK1p4MnFBUnJsN2RFODAyZU9TRzR1R3dEM3A3cUI0dENxcjVYTEFpNG9KN2M2SERvU0dlbks3S205NHBwVUNxY2VoQmVPSEF3PT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.5/CapCrush_1.1.5_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVXd2SzVCVGtkZ2JaWkgraUdIWGw2d3gxVUo2bUdwcEpxZG95MHFwaVFnOGUrblZJcGNwYzVidzQ2K2ZWeG1rQkc2S1YreEcvTUdRQVhFZHV5VEZTdlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE3MjkxCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS41CmVySGZYOFRYZ1YvTDdmWnlsQ0tRNlBsTk9hU2JiNnB1TU9XM2toRlhNOU5SWjA0SVZEazVJaEZ4ZjRtYXIrbk14SXVGZzBFNDIvUHd5U2hFcnZLL0RRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.4/CapCrush_1.1.4_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVXcwQ1lzK0xoaXRnVWk5TW1DdDQ2NnBxaUgvS3orTHRJemMxN2Jxc2lieVUwblYyc1lISzRhYlY0czVxSTVFUVptMnd5TzVmYUxUV1cydlh6MDZuTlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTc4MDM4CWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS40Cm1VZys2eTR2MzFXMkVZbVcyeU5Lalp3NjJ1SXU4eVlKVzZXNmZsQm5vZkZtdWQ3Z0Y3N2J1a3BVUW1VbWlxYXNRcXQxWlAzbzMxSVlzb2hPSGlWQUFnPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.5/CapCrush_1.1.5_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVTNpeUhUbVJyMEdvMGMxT2pQU1poMW4zM0lRVVRpZHRMb0V1RExwRC9FRjVwUlo2K2drMElRYmVBYlVvL1ZCc2hqaUE5UnVXTnF2T3Y3c1JIeUQ2SFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE3NTEyCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS41Ci9EVndFcFl3ejBwbFZDanFQV1RNNkRUMFJ5UHFodzVEeGRiMGMrOWNzcWFwb3NLYnRBd1dpdkNNUm1uNmlyRDFuVWFZcGh2ZGR5QmJ0Zm9uaEhWdUN3PT0K"
     }
   }
 }
