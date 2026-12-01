@@ -1,30 +1,30 @@
 {
-  "version": "0.3.70",
-  "notes": "The desktop app now uses the mobile app’s colors and typography. Select tags beside the meeting list heading, scroll through meeting types horizontally, and find keywords first in the context and keywords view.",
-  "pub_date": "2026-11-30T05:48:53.816401+00:00",
+  "version": "0.3.71",
+  "notes": "The app now guides you through permissions for recording and sharing a presentation. On Mac, if BizCrush is missing from the system audio or screen sharing permission list, drag its icon from the guide into the list. On Windows, you can open the relevant microphone or screen capture settings directly.",
+  "pub_date": "2026-12-01T09:29:03.993979+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC8xV2RPQ0dRQ2U0NENhWFNkRldrWlBvMEdNbkgyWjU5S3NSZEI1L3gxRzlFSHZrNVgvOHZZbGtjM3V2bE1acGFuVzFkcEI1V1VmWTczWEJtaHJMd0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE2ODQwCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjcwX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzAKWXhqdElrOGJ4bVhSWHBoVjFKUUhEWUkrWXVoSWlxc1RPbnJuMmxra2RKRVl5VUhuSHlsUEszT1ZreGJBL1hjcHpVdTROdFVJU3BIR1VuWUZNWUdERFE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.70/BizCrush-Tauri_0.3.70_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDk2aDFGZkpwaEpFSGhIYmJJV1F4N3RzSThDUUZHZjFnUDJuMVpjMk1pVytEdlkyTGhrc094ZmNFdFBiSUNwdlFKLy90UFFuZHpuQ2xsUDkxSUhYT2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE0NTAzCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjcxX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzEKOExyZ0p1MXIwOVJpU0lpRmtsZHRWWTZiK0VDTzBqT3UycGZKM2xjc2RlQ2xyY2J1YkMxaWNvVmZGL0d5UFloM2ZzTDlhZVhUbXZzM1BjbWgxaWJjQWc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.71/BizCrush-Tauri_0.3.71_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdreXIvays4ZzBhaHhFZktlQXNBR2hENjB1ckg2RWRVR3JNVmNJOVB3Vm5RUkJXZXdIa1BIdXlJelA4T2ZOQjdCcnFFVW4veFV6UmFjYllIOE9hNVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE3Mjc5CWZpbGU6Qml6Q3J1c2hfMC4zLjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzAKTFRjWmNWbHc3WnBMRmFYVHc0dFFYbWU0SGZhdFp1OWRpOXNZY29aRllobUhJVVZrVmoyQ2NSbktrZm5jd2N0bjVGSHZOSGZic09aUGZGemlTS3ZRQkE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.70/BizCrush_0.3.70_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDZldyswOUNHbGRjS3h2SkRkOEtuWHBtc2RYanZhZmVpV2c0TVpsTWJCYWU3L0l3by9JTnJpUXp4NkY1ZmttWmxJMHBKSUZzTjlkSVJIdTY1d0ZnZ0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE3MzA2CWZpbGU6Qml6Q3J1c2hfMC4zLjcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzEKbmx4eFlGbjg0enc1Ym40QWlBeUQwRUg5YzduUnB3czNlYis5UXNDVXJSK1g4NjZ0WjR5bm5SUTRsWDVUdzhyTmJPdm9HOW9rUWV0MlBITnVjRE1wQkE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.71/BizCrush_0.3.71_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBic0txbnA3a0FSVGpYSGxIRGJVTnRWdHFhT1dzZHlTSWhaWFNyZ0tJUEp6RmRYV0EvOGp6bWxVeUZwYmVSNTQyRTAvR1NWWWx2SjF0NkdGRWI4c0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDE3NzA4CWZpbGU6Qml6Q3J1c2hfMC4zLjcwX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43MApZdUpwTE0xY2dkSHhzOEdydU8vcWloUnRwT2ZVMldvbzRtK2c2RTRVa0NPZE5DOHRma1ZjMktkY05pMVNyNkdIbG83Sk5tQ250UDdjbUwyQUZTVnBEQT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.70/BizCrush_0.3.70_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdLV1dTdEUzcU5QbVgzdTVMdklnZExtMS80cTZUU25zY092amVNcUg0N3dLSWhPbDArRHEyNll3YTBLTGJFTG5hSDdxdVZtSWFZamx5c2F2MkpNR2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2Nzk1CWZpbGU6Qml6Q3J1c2hfMC4zLjcxX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43MQo2MlNCcXBUd2wzbmNKZFM4YlJVbTNZNEhybXNRVTF5cnpwVG42aGJJUFRPMEx4MHl1R09pMEFubm05eHJCSVBWYVVFRlBBYUJLclFueDdHaW5WKy9Ddz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.71/BizCrush_0.3.71_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "PC 화면의 색상과 글꼴을 모바일 앱에 맞췄습니다. 회의 목록 제목 옆에서 태그를 선택하고, 회의 유형을 가로로 스크롤할 수 있습니다. ‘컨텍스트, 키워드’에서는 키워드가 맨 위에 표시됩니다.",
-    "en": "The desktop app now uses the mobile app’s colors and typography. Select tags beside the meeting list heading, scroll through meeting types horizontally, and find keywords first in the context and keywords view.",
-    "ja": "PC版の配色とフォントをモバイルアプリに合わせました。会議一覧の見出しの横でタグを選択でき、会議の種類は横にスクロールできます。コンテキストとキーワードの画面では、キーワードを最初に表示します。",
-    "de": "Farben und Schrift der Desktop-App entsprechen jetzt der mobilen App. Tags lassen sich neben der Überschrift der Besprechungsliste auswählen. Die Besprechungstypen können horizontal durchgescrollt werden. In der Ansicht für Kontext und Schlüsselwörter stehen die Schlüsselwörter ganz oben.",
-    "es": "La aplicación de escritorio ahora usa los colores y la tipografía de la aplicación móvil. Puedes elegir etiquetas junto al título de la lista de reuniones y desplazarte horizontalmente por los tipos de reunión. Las palabras clave aparecen primero en la vista de contexto y palabras clave.",
-    "fr": "L’application de bureau reprend les couleurs et la typographie de l’application mobile. Les étiquettes se sélectionnent à côté du titre de la liste des réunions et les types de réunion défilent horizontalement. Les mots-clés apparaissent en premier dans la vue du contexte et des mots-clés.",
-    "pt-BR": "O app para computador agora usa as cores e a tipografia do app móvel. Escolha tags ao lado do título da lista de reuniões e role horizontalmente pelos tipos de reunião. As palavras-chave aparecem no topo da tela de contexto e palavras-chave.",
-    "ru": "Цвета и шрифты в настольном приложении теперь такие же, как в мобильном. Теги можно выбрать рядом с заголовком списка встреч, а типы встреч — прокручивать по горизонтали. В разделе контекста и ключевых слов первыми отображаются ключевые слова.",
-    "zh-CN": "桌面版的配色和字体已与移动版统一。现在可以在会议列表标题旁选择标签，横向滚动查看会议类型。在上下文和关键词页面中，关键词显示在最上方。"
+    "ko": "녹음과 프레젠테이션 화면 공유에 필요한 권한을 단계별로 안내합니다. Mac에서 시스템 오디오나 화면 공유 권한 목록에 BizCrush가 없으면 안내 카드의 앱 아이콘을 목록으로 끌어다 놓을 수 있습니다. Windows에서는 필요한 마이크 또는 화면 캡처 설정을 바로 열 수 있습니다.",
+    "en": "The app now guides you through permissions for recording and sharing a presentation. On Mac, if BizCrush is missing from the system audio or screen sharing permission list, drag its icon from the guide into the list. On Windows, you can open the relevant microphone or screen capture settings directly.",
+    "ja": "録音やプレゼンテーションの画面共有に必要な権限を手順に沿って案内します。Macでは、システムオーディオや画面共有の権限一覧にBizCrushがない場合、案内カードからアプリのアイコンをドラッグして追加できます。Windowsでは、マイクや画面キャプチャの設定を直接開けます。",
+    "de": "Die App führt Sie durch die Berechtigungen für Aufnahmen und die Bildschirmfreigabe bei Präsentationen. Fehlt BizCrush auf dem Mac in der Berechtigungsliste für Systemaudio oder Bildschirmfreigabe, ziehen Sie das App-Symbol aus dem Hinweis in die Liste. Unter Windows können Sie die passenden Mikrofon- oder Bildschirmaufnahmeeinstellungen direkt öffnen.",
+    "es": "La aplicación te guía al configurar los permisos de grabación y de pantalla compartida para presentaciones. En Mac, si BizCrush no aparece en la lista de permisos de audio del sistema o de pantalla compartida, puedes arrastrar su icono desde la guía hasta la lista. En Windows puedes abrir directamente los ajustes de micrófono o de captura de pantalla.",
+    "fr": "L’application vous guide pour autoriser l’enregistrement et le partage d’écran lors des présentations. Sur Mac, si BizCrush ne figure pas dans la liste des autorisations pour l’audio du système ou le partage d’écran, faites glisser son icône depuis le guide vers la liste. Sous Windows, vous pouvez ouvrir directement les paramètres du microphone ou de la capture d’écran.",
+    "pt-BR": "O app agora orienta você a configurar as permissões de gravação e compartilhamento de tela em apresentações. No Mac, se o BizCrush não aparecer na lista de permissões de áudio do sistema ou de compartilhamento de tela, arraste o ícone do app do guia para a lista. No Windows, você pode abrir diretamente as configurações de microfone ou de captura de tela.",
+    "ru": "Приложение подсказывает, как дать доступ к записи и показу экрана во время презентации. На Mac, если BizCrush нет в списке разрешений для записи системного звука или показа экрана, перетащите значок приложения из подсказки в список. В Windows можно сразу открыть настройки микрофона или захвата экрана.",
+    "zh-CN": "应用会逐步引导你开启录音和演示共享屏幕所需的权限。在 Mac 上，如果系统音频或屏幕共享的权限列表中没有 BizCrush，可以从引导卡片中将应用图标拖入列表。在 Windows 上，可以直接打开对应的麦克风或屏幕捕获设置。"
   }
 }
