@@ -1,16 +1,16 @@
 {
-  "version": "1.1.4",
-  "build": 7,
+  "version": "1.1.5",
+  "build": 8,
   "channel": "windows-stable",
-  "notes": "실시간 자막에서 화자가 바뀌면 새 줄에 화자 번호가 표시됩니다. 화자 분리는 기본으로 켜져 있으며 설정에서 끌 수 있습니다.\n\nLive captions show a speaker number on a new line when the speaker changes. Speaker separation is enabled by default and can be turned off in Settings.\n",
+  "notes": "Watch live captions with a friend on Mac and Windows. Share an invitation from your caption window, or paste a friend’s link to follow their subtitles in a floating window. Watching uses the host’s caption time.\n\nMac과 Windows에서도 친구와 실시간 자막을 같이 볼 수 있어요. 자막 창에서 친구를 초대하거나, 받은 링크를 붙여넣어 영상 위에 자막을 띄우세요. 함께 볼 때는 방장의 자막 시간을 사용해요.\n",
   "platforms": {
     "windows-aarch64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.4/CapCrush_1.1.4_windows-aarch64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWmpNSWYvbEtWbWJ6bEc2K0hxQ0VYNkNhSERnMGxRdTE2M0F5SE4rY1VnTGs0Wm9WNjZnR3BtVUo4c1BtdWRrKy9jOFpJdU9YL0U0UENBY3l0VzQrckFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTg0OTI3CWZpbGU6Q2FwQ3J1c2hfMS4xLjRfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjQKbzlmSkxPd0VsNkREV1JXa3Uwa0ZPbkhVOFFJQndUNGRTVzZXbENwd1EvdlF3SENmMkVYY2FxV0pjeTB2SjNTMHh3WFhPeWY2MjJ2UW41aHo0NGlKQkE9PQo="
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.5/CapCrush_1.1.5_windows-aarch64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWnRIUFF0UXE5bWhhd0RqMzlBV0h2d21tT2V2cml3ZHNVRXAyRVZ4VWl6T2t2QUVXc25Uc3E2R3NZVC9CeFRWUDVNbHE5MFJIcWx4U0xRRFFrTXVxaXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE3ODU0CWZpbGU6Q2FwQ3J1c2hfMS4xLjVfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjUKMVR5Z2Y2c2F5ckJlTzQxNmZBcFJMQ3pDOFRGZGVONkR6cEpxYk5ad01EWktkNVFubFNNV3ZMS3JmWDVsTHlFREFPclRQRnN0OXl1cWNqRGJJOVV5Q3c9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.4/CapCrush_1.1.4_windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWnNuVFZIYlV6S0N4NFhBejlvNGM2OHVEUmFESk44TVZ3bG5qOHdodm5EZDN3TEl5blluMWFvenRHTklvQjRhc1B4Ykc2d0VrSDJDWW9FTzBhdG4vYnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0OTg1MjExCWZpbGU6Q2FwQ3J1c2hfMS4xLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS40ClZpcWlydFA5ZkxTdi82dmFiTmcrMjFjaGNmZHV2bEd1b016MkxwRG1qMWFHMFZHNDhnbEM0R0wyWHlUZ0JQc2xLMFZWYXI5WS9PZG5oQkJ3K2ZBNERRPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.5/CapCrush_1.1.5_windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWnV4RktVdmkzZmUrSWtvajdoT2kvY01UVEVUOVk1ZnMvOU1FUXBiU1EwMm5aWStsTllBQzViSzB5Q1FiU0t6UWpsK3Z1VnNrcGdpN0pla2xNaUZTVmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE4MTQ3CWZpbGU6Q2FwQ3J1c2hfMS4xLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS41CkFManVlN2k2M3M0dDQxNmhCUk45R2VtOCt0NHZFTy9ZYkhyclpwb1VEbnNtcmdVVHVVeno4RGd5eHNUQ3V6WFg4d0hNaVA4WXVzYjFoQTl2Z0I3SEJnPT0K"
     }
   }
 }
