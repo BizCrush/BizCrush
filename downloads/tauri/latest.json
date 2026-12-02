@@ -1,30 +1,30 @@
 {
-  "version": "0.3.72",
-  "notes": "If a microphone disconnects during recording, BizCrush shows its status and marks the gap on the recording timeline. Device controls stay connected to the selected device when you navigate to another meeting. Participant names and profiles stay visible when a co-host updates the meeting.",
-  "pub_date": "2026-12-02T10:07:52.862837+00:00",
+  "version": "0.3.73",
+  "notes": "Names and titles stay in their original sentence when you switch languages mid-sentence. Long translations appear with the speech they belong to, and new presentation captions follow your selected typing speed. If the connection drops while loading caption history, BizCrush tries again automatically.",
+  "pub_date": "2026-12-02T18:47:48.607552+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDVKV2grODJ2dENkSytJbzVBMVpwQzBDaUFtZnpIOEdpVU51Vmd4U2IyNmpDMmZJRm1HUnV4SUFERE9YWThjZWoxaGV5T015VDNpY0ZEdW5ja2Ixa1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1MzEwCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjcyX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzIKTXJPU2N6bjFURHZBNC9zRzI5SkN3R25FV3ZmSXBMWmRQSnprMFU2SzJYcFA0NkV6aTBGKzdMaVJCcy80YmhxQkFQSTNhTkRqK1UrRFNvSFptSktUQlE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.72/BizCrush-Tauri_0.3.72_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC9STDJWNjc4cXhJY0U2VVNsamMvWG9CV3Jic21LcWZzRm90Ymd4eGdOWmdlR1VIRDY0TVdLQU1TSFNobzVqYjY4ZitXTkMxdENkRTdQbXh4N3Y4NHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM2MzY2CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjczX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzMKdGpSQ3lhVGoxV01QemZuQTNQVDIxK1dwYjduZTJncnhmYXgrUE5WNTJXM2xOQ1FaSG42QW5JUW9lVGVoSXVEQ3M4eURIZzdaK2RZWnc4VCt3dk01Qmc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.73/BizCrush-Tauri_0.3.73_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDlyQVhKOFJYMkVHUWltMmpaV1ZOTHlDa2UwM0ErS1ZxMDVVQnIyTUQ5T21ac2FNNWNJQjRoaWp6MnNHeGMxUW5ucmZpdG9XU2VuUnBCQytyNHdEL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1NjQzCWZpbGU6Qml6Q3J1c2hfMC4zLjcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzIKSG5IdnM3NFlRbDNpb05tTWNOeE9SRWdBK1M2WTE2SExkek44cjJWTy8xa1lJa1ZtSnRobmdyaUc5MlRkYUFCSFMwM09pamVEZzB5a21UaFdITzNQQVE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.72/BizCrush_0.3.72_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDFURzNubzRZK2dQWkRITnlpYW91RmdNTlM2aVlQajZWZ3d4M3dsclZJSUVFVlM2T0w5blRLWmpMSGtwT0xwK1lycGxrSE1MdFdMcUx0YTEyQlVMU1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM3MTYyCWZpbGU6Qml6Q3J1c2hfMC4zLjczX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzMKTzFCTWlhY28xL3dnL1hyN0JPT0IyOHhrM041cWFPYnIyNzJQVnJKdmdZcUVhcXN4K0t6bUw1UkVKYWlLZWFWTG1zR1h2YjQ1YXAycDhYSWtRSWk3QUE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.73/BizCrush_0.3.73_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDFhMVpKNm9vS2JOZUxOcXlQR1R4RXQ1eDJXU3JNMlc5enlUeG5GQlZtL29HdWF3UlcvL2luV3dUdmxjSlNLQktLa21uTG4wZkpQeWxuRmd1S0dhclFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA2MDQ0CWZpbGU6Qml6Q3J1c2hfMC4zLjcyX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43Mgo4d3ora2hvcjZ4UlhwQk5HWWtiOU1Rb0kwTUFOQmZlS2dtR1JqK0ttYnk3ekxNMzhEeGtia3hlVnhuR0NlcVpHendYWnMxWmNTT0FZdWM5clV2RXhBQT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.72/BizCrush_0.3.72_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDc3MVpCRmhUTWtVdVptWHJZYUd1TnFXNWh6eDVaWC81N0VuY0t5ZCtiVGVVem1pZlNxVHBPT0Z2RE9saGNqVkJPcjJCSWNsWnh3TnhmY1U3QkFMQndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM2ODE3CWZpbGU6Qml6Q3J1c2hfMC4zLjczX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43MwowWCswaERkQUpML3RBZ0d5cGRxYnhsWWkxWUNCUWJ2QWp4bHJxUHNYSW5UU3pCNS8wVkh4S3Jua3lGdThSSlU1TWtET2FTYjNBc3Bld1dmRmxJYUdCQT09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.73/BizCrush_0.3.73_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "녹음 중 마이크 연결이 끊기면 상태를 안내하고 녹음 타임라인에 빠진 구간을 표시합니다. 장치 제어창을 열어 둔 채 다른 회의로 이동해도 제어 대상이 유지됩니다. 공동 호스트가 회의를 업데이트할 때도 참가자의 이름과 프로필이 유지됩니다.",
-    "en": "If a microphone disconnects during recording, BizCrush shows its status and marks the gap on the recording timeline. Device controls stay connected to the selected device when you navigate to another meeting. Participant names and profiles stay visible when a co-host updates the meeting.",
-    "ja": "録音中にマイクの接続が切れると、状態と録音できなかった区間をタイムラインに表示します。別の会議に移動しても、開いている操作ウィンドウは選択したデバイスを操作できます。共同ホストが会議を更新しても、参加者名とプロフィールが保持されます。",
-    "de": "Wird das Mikrofon während einer Aufnahme getrennt, zeigt BizCrush den Status an und markiert die Lücke in der Zeitleiste. Beim Wechsel zu einer anderen Besprechung bleibt im Steuerfenster das ausgewählte Gerät aktiv. Namen und Profile der Teilnehmenden bleiben bei Aktualisierungen durch einen Co-Host sichtbar.",
-    "es": "Si el micrófono se desconecta durante una grabación, BizCrush muestra su estado y marca el tramo sin audio en la línea de tiempo. Los controles siguen vinculados al dispositivo seleccionado al cambiar de reunión. Los nombres y perfiles de los participantes se conservan cuando un coanfitrión actualiza la reunión.",
-    "fr": "Si le microphone se déconnecte pendant un enregistrement, BizCrush affiche son état et signale le passage manquant sur la chronologie. Les commandes restent associées à l’appareil sélectionné lorsque vous changez de réunion. Les noms et profils restent visibles après une mise à jour de la réunion par un coorganisateur.",
-    "pt-BR": "Se o microfone for desconectado durante a gravação, o BizCrush mostra o estado da conexão e marca o trecho sem áudio na linha do tempo. Os controles continuam associados ao dispositivo selecionado quando você muda de reunião. Os nomes e perfis dos participantes são mantidos quando um coanfitrião atualiza a reunião.",
-    "ru": "Если микрофон отключится во время записи, BizCrush покажет его состояние и отметит пропуск на шкале времени. При переходе в другую встречу окно управления останется связано с выбранным устройством. Имена и профили участников сохраняются, когда соорганизатор обновляет встречу.",
-    "zh-CN": "录音时麦克风断开连接，BizCrush 会显示其状态，并在时间轴上标出缺失的片段。切换到其他会议时，设备控制窗口仍控制原先选中的设备。共同主持人更新会议后，参会者的姓名和个人资料仍会保留。"
+    "ko": "여러 언어를 섞어 말해도 이름과 제목이 원래 문장에 한 번만 표시됩니다. 긴 번역은 해당 발화에 맞춰 표시되고, 발표 화면에서 새로 들어오는 자막에는 설정한 타이핑 속도가 적용됩니다. 자막 내역을 불러오다 연결이 끊기면 자동으로 한 번 더 시도합니다.",
+    "en": "Names and titles stay in their original sentence when you switch languages mid-sentence. Long translations appear with the speech they belong to, and new presentation captions follow your selected typing speed. If the connection drops while loading caption history, BizCrush tries again automatically.",
+    "ja": "文の途中で言語を切り替えても、名前やタイトルは元の文に一度だけ表示されます。長い翻訳は対応する発言と一緒に表示され、プレゼンテーション画面の新しい字幕には設定したタイピング速度が適用されます。 字幕履歴の読み込み中に接続が切れた場合は、自動的にもう一度試します。",
+    "de": "Wenn Sie mitten im Satz die Sprache wechseln, bleiben Namen und Titel in ihrem ursprünglichen Satz. Längere Übersetzungen erscheinen bei der zugehörigen Äußerung. Neue Präsentationsuntertitel werden mit der gewählten Tippgeschwindigkeit angezeigt. Wird die Verbindung beim Laden des Untertitelverlaufs unterbrochen, versucht BizCrush es automatisch erneut.",
+    "es": "Al cambiar de idioma en mitad de una frase, los nombres y títulos se mantienen en su frase original. Las traducciones largas aparecen junto a la intervención correspondiente. Los nuevos subtítulos de la presentación respetan la velocidad de escritura seleccionada. Si se interrumpe la conexión al cargar el historial de subtítulos, BizCrush vuelve a intentarlo automáticamente.",
+    "fr": "Si vous changez de langue au milieu d’une phrase, les noms et les titres restent dans leur phrase d’origine. Les longues traductions s’affichent avec les propos correspondants. Les nouveaux sous-titres de présentation suivent la vitesse de saisie choisie. Si la connexion est interrompue pendant le chargement de l’historique des sous-titres, BizCrush réessaie automatiquement.",
+    "pt-BR": "Ao mudar de idioma no meio de uma frase, os nomes e títulos permanecem na frase original. As traduções longas aparecem junto à fala correspondente. As novas legendas da apresentação seguem a velocidade de digitação selecionada. Se a conexão cair durante o carregamento do histórico de legendas, o BizCrush tenta novamente automaticamente.",
+    "ru": "При смене языка в середине фразы имена и названия остаются в исходном предложении. Длинные переводы отображаются рядом с соответствующей репликой, а новые субтитры презентации появляются с выбранной скоростью печати. Если при загрузке истории субтитров соединение прервётся, BizCrush автоматически повторит запрос.",
+    "zh-CN": "在一句话中切换语言时，人名和标题只在原句中显示一次。较长的翻译会跟随对应的发言显示，演示模式下的新字幕会以您设置的打字速度出现。 如果加载字幕记录时连接中断，BizCrush 会自动重试一次。"
   }
 }
