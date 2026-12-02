@@ -1,30 +1,30 @@
 {
-  "version": "0.3.71",
-  "notes": "The app now guides you through permissions for recording and sharing a presentation. On Mac, if BizCrush is missing from the system audio or screen sharing permission list, drag its icon from the guide into the list. On Windows, you can open the relevant microphone or screen capture settings directly.",
-  "pub_date": "2026-12-01T09:29:03.993979+00:00",
+  "version": "0.3.72",
+  "notes": "If a microphone disconnects during recording, BizCrush shows its status and marks the gap on the recording timeline. Device controls stay connected to the selected device when you navigate to another meeting. Participant names and profiles stay visible when a co-host updates the meeting.",
+  "pub_date": "2026-12-02T10:07:52.862837+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDk2aDFGZkpwaEpFSGhIYmJJV1F4N3RzSThDUUZHZjFnUDJuMVpjMk1pVytEdlkyTGhrc094ZmNFdFBiSUNwdlFKLy90UFFuZHpuQ2xsUDkxSUhYT2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE0NTAzCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjcxX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzEKOExyZ0p1MXIwOVJpU0lpRmtsZHRWWTZiK0VDTzBqT3UycGZKM2xjc2RlQ2xyY2J1YkMxaWNvVmZGL0d5UFloM2ZzTDlhZVhUbXZzM1BjbWgxaWJjQWc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.71/BizCrush-Tauri_0.3.71_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDVKV2grODJ2dENkSytJbzVBMVpwQzBDaUFtZnpIOEdpVU51Vmd4U2IyNmpDMmZJRm1HUnV4SUFERE9YWThjZWoxaGV5T015VDNpY0ZEdW5ja2Ixa1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1MzEwCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjcyX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzIKTXJPU2N6bjFURHZBNC9zRzI5SkN3R25FV3ZmSXBMWmRQSnprMFU2SzJYcFA0NkV6aTBGKzdMaVJCcy80YmhxQkFQSTNhTkRqK1UrRFNvSFptSktUQlE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.72/BizCrush-Tauri_0.3.72_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDZldyswOUNHbGRjS3h2SkRkOEtuWHBtc2RYanZhZmVpV2c0TVpsTWJCYWU3L0l3by9JTnJpUXp4NkY1ZmttWmxJMHBKSUZzTjlkSVJIdTY1d0ZnZ0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE3MzA2CWZpbGU6Qml6Q3J1c2hfMC4zLjcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzEKbmx4eFlGbjg0enc1Ym40QWlBeUQwRUg5YzduUnB3czNlYis5UXNDVXJSK1g4NjZ0WjR5bm5SUTRsWDVUdzhyTmJPdm9HOW9rUWV0MlBITnVjRE1wQkE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.71/BizCrush_0.3.71_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDlyQVhKOFJYMkVHUWltMmpaV1ZOTHlDa2UwM0ErS1ZxMDVVQnIyTUQ5T21ac2FNNWNJQjRoaWp6MnNHeGMxUW5ucmZpdG9XU2VuUnBCQytyNHdEL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1NjQzCWZpbGU6Qml6Q3J1c2hfMC4zLjcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzIKSG5IdnM3NFlRbDNpb05tTWNOeE9SRWdBK1M2WTE2SExkek44cjJWTy8xa1lJa1ZtSnRobmdyaUc5MlRkYUFCSFMwM09pamVEZzB5a21UaFdITzNQQVE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.72/BizCrush_0.3.72_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdLV1dTdEUzcU5QbVgzdTVMdklnZExtMS80cTZUU25zY092amVNcUg0N3dLSWhPbDArRHEyNll3YTBLTGJFTG5hSDdxdVZtSWFZamx5c2F2MkpNR2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2Nzk1CWZpbGU6Qml6Q3J1c2hfMC4zLjcxX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43MQo2MlNCcXBUd2wzbmNKZFM4YlJVbTNZNEhybXNRVTF5cnpwVG42aGJJUFRPMEx4MHl1R09pMEFubm05eHJCSVBWYVVFRlBBYUJLclFueDdHaW5WKy9Ddz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.71/BizCrush_0.3.71_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDFhMVpKNm9vS2JOZUxOcXlQR1R4RXQ1eDJXU3JNMlc5enlUeG5GQlZtL29HdWF3UlcvL2luV3dUdmxjSlNLQktLa21uTG4wZkpQeWxuRmd1S0dhclFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA2MDQ0CWZpbGU6Qml6Q3J1c2hfMC4zLjcyX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43Mgo4d3ora2hvcjZ4UlhwQk5HWWtiOU1Rb0kwTUFOQmZlS2dtR1JqK0ttYnk3ekxNMzhEeGtia3hlVnhuR0NlcVpHendYWnMxWmNTT0FZdWM5clV2RXhBQT09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.72/BizCrush_0.3.72_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "녹음과 프레젠테이션 화면 공유에 필요한 권한을 단계별로 안내합니다. Mac에서 시스템 오디오나 화면 공유 권한 목록에 BizCrush가 없으면 안내 카드의 앱 아이콘을 목록으로 끌어다 놓을 수 있습니다. Windows에서는 필요한 마이크 또는 화면 캡처 설정을 바로 열 수 있습니다.",
-    "en": "The app now guides you through permissions for recording and sharing a presentation. On Mac, if BizCrush is missing from the system audio or screen sharing permission list, drag its icon from the guide into the list. On Windows, you can open the relevant microphone or screen capture settings directly.",
-    "ja": "録音やプレゼンテーションの画面共有に必要な権限を手順に沿って案内します。Macでは、システムオーディオや画面共有の権限一覧にBizCrushがない場合、案内カードからアプリのアイコンをドラッグして追加できます。Windowsでは、マイクや画面キャプチャの設定を直接開けます。",
-    "de": "Die App führt Sie durch die Berechtigungen für Aufnahmen und die Bildschirmfreigabe bei Präsentationen. Fehlt BizCrush auf dem Mac in der Berechtigungsliste für Systemaudio oder Bildschirmfreigabe, ziehen Sie das App-Symbol aus dem Hinweis in die Liste. Unter Windows können Sie die passenden Mikrofon- oder Bildschirmaufnahmeeinstellungen direkt öffnen.",
-    "es": "La aplicación te guía al configurar los permisos de grabación y de pantalla compartida para presentaciones. En Mac, si BizCrush no aparece en la lista de permisos de audio del sistema o de pantalla compartida, puedes arrastrar su icono desde la guía hasta la lista. En Windows puedes abrir directamente los ajustes de micrófono o de captura de pantalla.",
-    "fr": "L’application vous guide pour autoriser l’enregistrement et le partage d’écran lors des présentations. Sur Mac, si BizCrush ne figure pas dans la liste des autorisations pour l’audio du système ou le partage d’écran, faites glisser son icône depuis le guide vers la liste. Sous Windows, vous pouvez ouvrir directement les paramètres du microphone ou de la capture d’écran.",
-    "pt-BR": "O app agora orienta você a configurar as permissões de gravação e compartilhamento de tela em apresentações. No Mac, se o BizCrush não aparecer na lista de permissões de áudio do sistema ou de compartilhamento de tela, arraste o ícone do app do guia para a lista. No Windows, você pode abrir diretamente as configurações de microfone ou de captura de tela.",
-    "ru": "Приложение подсказывает, как дать доступ к записи и показу экрана во время презентации. На Mac, если BizCrush нет в списке разрешений для записи системного звука или показа экрана, перетащите значок приложения из подсказки в список. В Windows можно сразу открыть настройки микрофона или захвата экрана.",
-    "zh-CN": "应用会逐步引导你开启录音和演示共享屏幕所需的权限。在 Mac 上，如果系统音频或屏幕共享的权限列表中没有 BizCrush，可以从引导卡片中将应用图标拖入列表。在 Windows 上，可以直接打开对应的麦克风或屏幕捕获设置。"
+    "ko": "녹음 중 마이크 연결이 끊기면 상태를 안내하고 녹음 타임라인에 빠진 구간을 표시합니다. 장치 제어창을 열어 둔 채 다른 회의로 이동해도 제어 대상이 유지됩니다. 공동 호스트가 회의를 업데이트할 때도 참가자의 이름과 프로필이 유지됩니다.",
+    "en": "If a microphone disconnects during recording, BizCrush shows its status and marks the gap on the recording timeline. Device controls stay connected to the selected device when you navigate to another meeting. Participant names and profiles stay visible when a co-host updates the meeting.",
+    "ja": "録音中にマイクの接続が切れると、状態と録音できなかった区間をタイムラインに表示します。別の会議に移動しても、開いている操作ウィンドウは選択したデバイスを操作できます。共同ホストが会議を更新しても、参加者名とプロフィールが保持されます。",
+    "de": "Wird das Mikrofon während einer Aufnahme getrennt, zeigt BizCrush den Status an und markiert die Lücke in der Zeitleiste. Beim Wechsel zu einer anderen Besprechung bleibt im Steuerfenster das ausgewählte Gerät aktiv. Namen und Profile der Teilnehmenden bleiben bei Aktualisierungen durch einen Co-Host sichtbar.",
+    "es": "Si el micrófono se desconecta durante una grabación, BizCrush muestra su estado y marca el tramo sin audio en la línea de tiempo. Los controles siguen vinculados al dispositivo seleccionado al cambiar de reunión. Los nombres y perfiles de los participantes se conservan cuando un coanfitrión actualiza la reunión.",
+    "fr": "Si le microphone se déconnecte pendant un enregistrement, BizCrush affiche son état et signale le passage manquant sur la chronologie. Les commandes restent associées à l’appareil sélectionné lorsque vous changez de réunion. Les noms et profils restent visibles après une mise à jour de la réunion par un coorganisateur.",
+    "pt-BR": "Se o microfone for desconectado durante a gravação, o BizCrush mostra o estado da conexão e marca o trecho sem áudio na linha do tempo. Os controles continuam associados ao dispositivo selecionado quando você muda de reunião. Os nomes e perfis dos participantes são mantidos quando um coanfitrião atualiza a reunião.",
+    "ru": "Если микрофон отключится во время записи, BizCrush покажет его состояние и отметит пропуск на шкале времени. При переходе в другую встречу окно управления останется связано с выбранным устройством. Имена и профили участников сохраняются, когда соорганизатор обновляет встречу.",
+    "zh-CN": "录音时麦克风断开连接，BizCrush 会显示其状态，并在时间轴上标出缺失的片段。切换到其他会议时，设备控制窗口仍控制原先选中的设备。共同主持人更新会议后，参会者的姓名和个人资料仍会保留。"
   }
 }
