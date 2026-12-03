@@ -1,30 +1,30 @@
 {
-  "version": "0.3.74",
-  "notes": "BizCrush asks for confirmation only when another device is already recording the same meeting. While the prompt is open, live captions keep scrolling, and reading earlier captions keeps your place. The close button stays visible as you scroll through meeting settings.",
-  "pub_date": "2026-12-03T16:43:23.882039+00:00",
+  "version": "0.3.75",
+  "notes": "Presentation captions now use 1.2× line spacing by default. The slider on the web presentation and desktop remote lets you adjust it from 0.5× to 2×.",
+  "pub_date": "2026-12-03T17:16:30.996056+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDRxUjJsR2EyNmtEalYzUTZLdmtyZU5PSU14dDFJaFpQTldsa0VRQVlxaEcwbHJQMU5KdnVtRi9PeWZvR2xzbHRLVjlVRVhXTmlMeXh0QktCeDVjdVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE1NTIyCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc0X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzQKaUZRL1JGUm1ZQkZnOW1KdzVKOFN4WW1MVGl3QnhLaldDNTBFS3Q2OFptNlFJaFgyT1lRL29UdTFJLzRHdURiU2hQdFBRYXREYTYwSUh4RitIb3lUQ1E9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.74/BizCrush-Tauri_0.3.74_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDM0K0FhSTBsOWp3amdMZVVRMm9OMUd4MmVVakU0dk9wWVpYc3psY3NVTEdxNVVpZ2lrNVRUY2xWcUcxeWlvaHVQK2MxQkV0czJuNUQrcmxQTTJaaVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3NTIzCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc1X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzUKMTRkN2xTWWJsTFY5cy8vTDhFbjBaWlV3RVJqRXNLTVJ3U1BWNWpKL0lGVHFGY1R6czRWSFJoSTJzVm1TMmI2VUw1NkRGN1lkU0xqMFowbkhtSWw4Qmc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.75/BizCrush-Tauri_0.3.75_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHhpOFZOdTJBZDdDT0s3dG84S3RLd05GL0hXWCtzSDRvblljZDVjZ2lSbWFxbXZjOEdtVzVaN0xveTJnNE5sK2JlNTZVQ0pzMFV2Q3VISXhHaytjalFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE2MTgwCWZpbGU6Qml6Q3J1c2hfMC4zLjc0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzQKaDdzYnV5MjBGMCtqemZoVUk4a1V6RkdPSWVDL1RZRmM4ZGZMYWx1Z2tiQUhrSi9ONTcrTHR6NlFONldCczRWU0Zubm1CTll6Mm5tNzI1cExFQnNLQ0E9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.74/BizCrush_0.3.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDdHM21kR3pEdEdZSzRNeVpyTjRWUXFSOG01Sjc1QUxaaTQzbW53N1ljYnBMdEdEOXd0YXcyczN3Z2NHcVQ4M3VzVWdPNTZjZzZTL2pVUXYwTDlkT3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3NzA2CWZpbGU6Qml6Q3J1c2hfMC4zLjc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzUKZU9NRTVwUi9RaTBzOWFpcjVreFEzK0NMYmdKVXhGZVViOEt5N0JKb0lYaXVLNEIvZ2ZId2lJUGMvcXVWMllCdVcva2d6UmQ1REFKdzl1S21JUkhQQlE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.75/BizCrush_0.3.75_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcCtiUXZpNzFaSHdPVFVHNm12K2JWT2NSYlRDUSswSlBKcHltZURYNUkrQ2NtUHI4MktvWHNoQU45TmpSRWNlc1FydFZUR1V5M2tWQ2Q2S1FkcDBTSGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE1NzE3CWZpbGU6Qml6Q3J1c2hfMC4zLjc0X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43NApOT200TzNnUlJZdG4yM3ovWmNqU0xOYUhGQlNoNzJpNlYzY1dpd2hjMUQ0OHVrV2lXUHhXUzJ3Y1VSdG1oeDEzNGMyVHIvTytTTDlUZVZyQnVFMUpDQT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.74/BizCrush_0.3.74_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDEzSTJZU0I2cjhUT3dqeXJCNTJyeUFEMEhBNkJkRGhGQ1prd2JZZEhaQlJKazBjRkRYNDh0bTlrekx2VmpydU92THl3VjUzTDZpa05pZFZyQmtLQWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4MTU4CWZpbGU6Qml6Q3J1c2hfMC4zLjc1X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43NQp3ZTdqWkRmMWJlL3Vvd2lVVFBvSUdkelo4QWk0Zk5Sd0o5dzVYK0tMT1FiYmtiN3VNQTJhR3VsZVVISHRxb2FxK0dxRVRMVTg1WElxTHJvalRPa0xCZz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.75/BizCrush_0.3.75_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "같은 회의를 다른 기기에서 녹음 중인 경우에만 확인 창이 열립니다. 확인 창이 열려 있어도 실시간 자막을 따라가거나 이전 자막을 읽던 위치를 유지할 수 있습니다. 회의 설정을 스크롤해도 닫기 버튼이 계속 보입니다.",
-    "en": "BizCrush asks for confirmation only when another device is already recording the same meeting. While the prompt is open, live captions keep scrolling, and reading earlier captions keeps your place. The close button stays visible as you scroll through meeting settings.",
-    "ja": "別の端末で同じ会議を録音中のときだけ、確認画面が表示されます。確認画面を開いてもリアルタイム字幕は流れ続け、過去の字幕を読んでいる場合はその位置が保たれます。会議設定をスクロールしても閉じるボタンが表示されます。",
-    "de": "BizCrush fragt nur nach, wenn ein anderes Gerät dieselbe Besprechung bereits aufzeichnet. Während der Rückfrage laufen Live-Untertitel weiter. Wer frühere Untertitel liest, behält die Leseposition. Die Schließen-Schaltfläche bleibt beim Scrollen in den Besprechungseinstellungen sichtbar.",
-    "es": "BizCrush solo pide confirmación si otro dispositivo ya está grabando la misma reunión. Mientras el aviso está abierto, los subtítulos en directo siguen avanzando. Si lees subtítulos anteriores, se conserva tu posición. El botón de cierre sigue visible al desplazarte por los ajustes de la reunión.",
-    "fr": "BizCrush demande une confirmation uniquement si un autre appareil enregistre déjà la même réunion. Pendant cette confirmation, les sous-titres en direct continuent de défiler. Si vous relisez des sous-titres précédents, votre position est conservée. Le bouton de fermeture reste visible dans les réglages de la réunion.",
-    "pt-BR": "O BizCrush só pede confirmação quando outro dispositivo já está gravando a mesma reunião. As legendas ao vivo continuam rolando enquanto o aviso está aberto. Se você estiver lendo legendas anteriores, sua posição é preservada. O botão de fechar continua visível ao rolar as configurações da reunião.",
-    "ru": "BizCrush запрашивает подтверждение, только если другое устройство уже записывает ту же встречу. Пока открыто окно подтверждения, новые субтитры продолжают появляться, а при чтении предыдущих субтитров сохраняется позиция прокрутки. Кнопка закрытия остаётся видимой при прокрутке настроек встречи.",
-    "zh-CN": "仅当另一台设备正在录制同一场会议时，BizCrush 才会弹出确认窗口。窗口打开时，实时字幕会继续滚动；如果您正在查看之前的字幕，阅读位置会保留。滚动会议设置时，关闭按钮会始终显示。"
+    "ko": "프레젠테이션 자막의 기본 줄 간격이 1.2배로 바뀌었습니다. 웹 발표 화면과 PC 리모컨에서 슬라이더로 0.5배부터 2배까지 조절할 수 있습니다.",
+    "en": "Presentation captions now use 1.2× line spacing by default. The slider on the web presentation and desktop remote lets you adjust it from 0.5× to 2×.",
+    "ja": "プレゼンテーション字幕の標準の行間が1.2倍になりました。Webのプレゼンテーション画面とPCリモコンのスライダーで、0.5倍から2倍まで調整できます。",
+    "de": "Der Standardzeilenabstand für Präsentationsuntertitel beträgt jetzt 1,2. In der Webpräsentation und auf der Desktop-Fernbedienung lässt er sich mit dem Regler zwischen 0,5 und 2 einstellen.",
+    "es": "Los subtítulos de las presentaciones ahora tienen un interlineado predeterminado de 1,2. Puedes ajustarlo entre 0,5 y 2 desde la presentación web o el mando de la aplicación de escritorio.",
+    "fr": "Les sous-titres de présentation utilisent désormais un interligne de 1,2 par défaut. Le curseur de la présentation web et de la télécommande sur ordinateur permet de le régler entre 0,5 et 2.",
+    "pt-BR": "As legendas das apresentações agora usam espaçamento padrão de 1,2 entre as linhas. O controle deslizante da apresentação na web e do controle remoto no computador permite ajustar o valor de 0,5 a 2.",
+    "ru": "Межстрочный интервал субтитров презентации по умолчанию теперь равен 1,2. Ползунок в веб-презентации и на пульте в приложении для компьютера позволяет менять его от 0,5 до 2.",
+    "zh-CN": "演示字幕的默认行距已调整为 1.2 倍。您可以在网页演示界面和桌面端遥控器上使用滑块，在 0.5 倍到 2 倍之间调节行距。"
   }
 }
