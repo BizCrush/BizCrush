@@ -1,30 +1,30 @@
 {
-  "version": "0.3.75",
-  "notes": "Presentation captions now use 1.2× line spacing by default. The slider on the web presentation and desktop remote lets you adjust it from 0.5× to 2×.",
-  "pub_date": "2026-12-03T17:16:30.996056+00:00",
+  "version": "0.3.76",
+  "notes": "Share friend invitations on bizcru.sh. Open a meeting invitation from your email and sign in with the invited account.",
+  "pub_date": "2026-12-04T13:29:51.886262+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDM0K0FhSTBsOWp3amdMZVVRMm9OMUd4MmVVakU0dk9wWVpYc3psY3NVTEdxNVVpZ2lrNVRUY2xWcUcxeWlvaHVQK2MxQkV0czJuNUQrcmxQTTJaaVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3NTIzCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc1X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzUKMTRkN2xTWWJsTFY5cy8vTDhFbjBaWlV3RVJqRXNLTVJ3U1BWNWpKL0lGVHFGY1R6czRWSFJoSTJzVm1TMmI2VUw1NkRGN1lkU0xqMFowbkhtSWw4Qmc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.75/BizCrush-Tauri_0.3.75_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDFocXZkaUk4K2xSYTdmWFUzRVhXVVFLKy9NY0J1K3Z5UUNsaTBwaWdPMVBqbG1aWm5MVTNSMUw4aEJPSXNZVDUrMXRSSkk1TXhrbEFOVnA2UkpiRVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwMTYwCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc2X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzYKUTg0cWY3RCt4YUsrTGljM2h4S051bTBQU3ltdFdRY3d1RHZmYXFmYUUyVFJUM0VOTGdJSVlmWERGcHhHWkdEU3RWck5CWG9USDEyMExKbHp5bUwrQXc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.76/BizCrush-Tauri_0.3.76_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDdHM21kR3pEdEdZSzRNeVpyTjRWUXFSOG01Sjc1QUxaaTQzbW53N1ljYnBMdEdEOXd0YXcyczN3Z2NHcVQ4M3VzVWdPNTZjZzZTL2pVUXYwTDlkT3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE3NzA2CWZpbGU6Qml6Q3J1c2hfMC4zLjc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzUKZU9NRTVwUi9RaTBzOWFpcjVreFEzK0NMYmdKVXhGZVViOEt5N0JKb0lYaXVLNEIvZ2ZId2lJUGMvcXVWMllCdVcva2d6UmQ1REFKdzl1S21JUkhQQlE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.75/BizCrush_0.3.75_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHk2TzkycHp2S3VDOTB3NkJYN3RtWGszaUtSWU52Z3doN3hvaXAwSWZUSk45UnFIZXgvbzVWcWVsa1B2RXlyUTh4L1FGYnFGelNtSXEydlFtU29DMXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwNjEzCWZpbGU6Qml6Q3J1c2hfMC4zLjc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzYKYXRDRmc3aEdnbXpvU2IxN2dxV3lrTlBGRm5XRjVFODJ5TVg0QThiMmJTbW9oakdxNzRXZjc2ODFiWGRNMFBXZDV2Q1BCVG1mTzdQeHFxNThDajBpQlE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.76/BizCrush_0.3.76_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDEzSTJZU0I2cjhUT3dqeXJCNTJyeUFEMEhBNkJkRGhGQ1prd2JZZEhaQlJKazBjRkRYNDh0bTlrekx2VmpydU92THl3VjUzTDZpa05pZFZyQmtLQWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE4MTU4CWZpbGU6Qml6Q3J1c2hfMC4zLjc1X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43NQp3ZTdqWkRmMWJlL3Vvd2lVVFBvSUdkelo4QWk0Zk5Sd0o5dzVYK0tMT1FiYmtiN3VNQTJhR3VsZVVISHRxb2FxK0dxRVRMVTg1WElxTHJvalRPa0xCZz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.75/BizCrush_0.3.75_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHh1ZndmdFU1ZkNaVS8zOGVBTVZ0U2g1VmtKakJTdWdzZlhpNjF4cEtEanN3aUczT3BqcStFQUJQNFpaL2RNTlNWZXNUMzVQVUExZzVSU2VsemFWSXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwOTYyCWZpbGU6Qml6Q3J1c2hfMC4zLjc2X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43Ngp6OGVKWXdXOWRoaGFURE05UlhiRkVXZnpkOUhTbjBYL3hMdDF6MTk1S3g5ODlyKzlnQ0VveEFySVpWZE4vQmxacEkxN2QvTnp1UjA2UmJvK3RIMkFCdz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.76/BizCrush_0.3.76_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "프레젠테이션 자막의 기본 줄 간격이 1.2배로 바뀌었습니다. 웹 발표 화면과 PC 리모컨에서 슬라이더로 0.5배부터 2배까지 조절할 수 있습니다.",
-    "en": "Presentation captions now use 1.2× line spacing by default. The slider on the web presentation and desktop remote lets you adjust it from 0.5× to 2×.",
-    "ja": "プレゼンテーション字幕の標準の行間が1.2倍になりました。Webのプレゼンテーション画面とPCリモコンのスライダーで、0.5倍から2倍まで調整できます。",
-    "de": "Der Standardzeilenabstand für Präsentationsuntertitel beträgt jetzt 1,2. In der Webpräsentation und auf der Desktop-Fernbedienung lässt er sich mit dem Regler zwischen 0,5 und 2 einstellen.",
-    "es": "Los subtítulos de las presentaciones ahora tienen un interlineado predeterminado de 1,2. Puedes ajustarlo entre 0,5 y 2 desde la presentación web o el mando de la aplicación de escritorio.",
-    "fr": "Les sous-titres de présentation utilisent désormais un interligne de 1,2 par défaut. Le curseur de la présentation web et de la télécommande sur ordinateur permet de le régler entre 0,5 et 2.",
-    "pt-BR": "As legendas das apresentações agora usam espaçamento padrão de 1,2 entre as linhas. O controle deslizante da apresentação na web e do controle remoto no computador permite ajustar o valor de 0,5 a 2.",
-    "ru": "Межстрочный интервал субтитров презентации по умолчанию теперь равен 1,2. Ползунок в веб-презентации и на пульте в приложении для компьютера позволяет менять его от 0,5 до 2.",
-    "zh-CN": "演示字幕的默认行距已调整为 1.2 倍。您可以在网页演示界面和桌面端遥控器上使用滑块，在 0.5 倍到 2 倍之间调节行距。"
+    "ko": "친구 초대 링크를 bizcru.sh에서 공유할 수 있습니다. 회의 초대 메일의 링크를 열면 초대받은 계정으로 회의에 들어갈 수 있습니다.",
+    "en": "Share friend invitations on bizcru.sh. Open a meeting invitation from your email and sign in with the invited account.",
+    "ja": "bizcru.sh から友達への招待を共有できます。メールの会議招待を開き、招待されたアカウントでログインできます。",
+    "de": "Teile Einladungen für Freunde über bizcru.sh. Öffne eine Meeting-Einladung aus deiner E-Mail und melde dich mit dem eingeladenen Konto an.",
+    "es": "Comparte invitaciones de amistad en bizcru.sh. Abre la invitación a una reunión desde tu correo e inicia sesión con la cuenta invitada.",
+    "fr": "Partagez vos invitations sur bizcru.sh. Ouvrez une invitation à une réunion depuis votre e-mail et connectez-vous avec le compte invité.",
+    "pt-BR": "Compartilhe convites para amigos pelo bizcru.sh. Abra o convite para a reunião no seu e-mail e entre com a conta convidada.",
+    "ru": "Делитесь приглашениями для друзей через bizcru.sh. Откройте приглашение на встречу из письма и войдите в приглашённую учётную запись.",
+    "zh-CN": "通过 bizcru.sh 分享好友邀请。打开邮件中的会议邀请，并使用受邀账户登录。"
   }
 }
