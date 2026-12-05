@@ -1,30 +1,30 @@
 {
-  "version": "0.3.76",
-  "notes": "Share friend invitations on bizcru.sh. Open a meeting invitation from your email and sign in with the invited account.",
-  "pub_date": "2026-12-04T13:29:51.886262+00:00",
+  "version": "0.3.77",
+  "notes": "Meeting captions now retry if loading stalls. You can still play a recording saved on your device after its original message is deleted.",
+  "pub_date": "2026-12-05T07:50:54.895439+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDFocXZkaUk4K2xSYTdmWFUzRVhXVVFLKy9NY0J1K3Z5UUNsaTBwaWdPMVBqbG1aWm5MVTNSMUw4aEJPSXNZVDUrMXRSSkk1TXhrbEFOVnA2UkpiRVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwMTYwCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc2X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzYKUTg0cWY3RCt4YUsrTGljM2h4S051bTBQU3ltdFdRY3d1RHZmYXFmYUUyVFJUM0VOTGdJSVlmWERGcHhHWkdEU3RWck5CWG9USDEyMExKbHp5bUwrQXc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.76/BizCrush-Tauri_0.3.76_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDdyL3EyWmRwa2U0bEpxZHlTNUtnUGlFb3hLempZU0tmOCs5Rm0zdGlXbkxhQzBBWktCQzZHMjBFdEZQaDZsSklDbGFFVjc5MHRocGN1OElaZlR1NWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM2ODI0CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc3X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzcKeWUvQU82RUtmME52eTNiSEJtNFB5SEdJazNHQiszdWV5SjVLMHBHS3JNU3NKSHovcXdoWXBiN0g2eUxGTnFkOUhzeE5oTUVSNTd1Z01DeE9nOTVnQ2c9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.77/BizCrush-Tauri_0.3.77_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHk2TzkycHp2S3VDOTB3NkJYN3RtWGszaUtSWU52Z3doN3hvaXAwSWZUSk45UnFIZXgvbzVWcWVsa1B2RXlyUTh4L1FGYnFGelNtSXEydlFtU29DMXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwNjEzCWZpbGU6Qml6Q3J1c2hfMC4zLjc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzYKYXRDRmc3aEdnbXpvU2IxN2dxV3lrTlBGRm5XRjVFODJ5TVg0QThiMmJTbW9oakdxNzRXZjc2ODFiWGRNMFBXZDV2Q1BCVG1mTzdQeHFxNThDajBpQlE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.76/BizCrush_0.3.76_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC92UTBsV3J1L213OUlxdkpIc1FDZGdWLzJodXVvM0pyZ3A3OUVIeHVWRWFsVDRNSnpBS3VNYUdKR1BWekxIb2pXVjMrTmYyWFV3V1FPOWdYdmRLRVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3MDIxCWZpbGU6Qml6Q3J1c2hfMC4zLjc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzcKOFBtUUU1bFZXcWVYUVB3a0ptcUtnNlgxZXZHdUlHQkt2K1R1dXlGYWhGcW5lNklNUHF3eGw2YklxRU01NnFvMFcyUG5HQnpDZjZRdVJ0cnlaMXpSQ0E9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.77/BizCrush_0.3.77_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHh1ZndmdFU1ZkNaVS8zOGVBTVZ0U2g1VmtKakJTdWdzZlhpNjF4cEtEanN3aUczT3BqcStFQUJQNFpaL2RNTlNWZXNUMzVQVUExZzVSU2VsemFWSXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkwOTYyCWZpbGU6Qml6Q3J1c2hfMC4zLjc2X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43Ngp6OGVKWXdXOWRoaGFURE05UlhiRkVXZnpkOUhTbjBYL3hMdDF6MTk1S3g5ODlyKzlnQ0VveEFySVpWZE4vQmxacEkxN2QvTnp1UjA2UmJvK3RIMkFCdz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.76/BizCrush_0.3.76_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDZSSmFheUVLQW91UUxyc0oyU0ZYa0o5OTJpREo0Ri83K3krZGVyRzBjK3dEaFZNblRmQWRlM3N1RGN4SGRRS0ZIUFFYTUxQUFY0Wkd2MWV1U3A4L0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3MDE2CWZpbGU6Qml6Q3J1c2hfMC4zLjc3X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43NwpvMTEybWVXL2U2ZDVTVVJVaEtlSUFvOENTN3ozaFYwVS9RbjNpUWxyM0V0U1VvR2F3azUxVWVVSEVYU2Vkd2l1QnZ5WkN4TzVPMk56RnhRZmZJU0FEdz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.77/BizCrush_0.3.77_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "친구 초대 링크를 bizcru.sh에서 공유할 수 있습니다. 회의 초대 메일의 링크를 열면 초대받은 계정으로 회의에 들어갈 수 있습니다.",
-    "en": "Share friend invitations on bizcru.sh. Open a meeting invitation from your email and sign in with the invited account.",
-    "ja": "bizcru.sh から友達への招待を共有できます。メールの会議招待を開き、招待されたアカウントでログインできます。",
-    "de": "Teile Einladungen für Freunde über bizcru.sh. Öffne eine Meeting-Einladung aus deiner E-Mail und melde dich mit dem eingeladenen Konto an.",
-    "es": "Comparte invitaciones de amistad en bizcru.sh. Abre la invitación a una reunión desde tu correo e inicia sesión con la cuenta invitada.",
-    "fr": "Partagez vos invitations sur bizcru.sh. Ouvrez une invitation à une réunion depuis votre e-mail et connectez-vous avec le compte invité.",
-    "pt-BR": "Compartilhe convites para amigos pelo bizcru.sh. Abra o convite para a reunião no seu e-mail e entre com a conta convidada.",
-    "ru": "Делитесь приглашениями для друзей через bizcru.sh. Откройте приглашение на встречу из письма и войдите в приглашённую учётную запись.",
-    "zh-CN": "通过 bizcru.sh 分享好友邀请。打开邮件中的会议邀请，并使用受邀账户登录。"
+    "ko": "회의 자막을 불러오다 연결이 멈추면 자동으로 다시 시도합니다. 원본 메시지를 삭제한 뒤에도 기기에 저장된 녹음을 재생할 수 있습니다.",
+    "en": "Meeting captions now retry if loading stalls. You can still play a recording saved on your device after its original message is deleted.",
+    "ja": "会議の字幕の読み込みが止まると自動で再試行します。元のメッセージを削除した後も、端末に保存した録音を再生できます。",
+    "de": "Wenn das Laden der Meeting-Untertitel stockt, versucht die App es erneut. Auf dem Gerät gespeicherte Aufnahmen lassen sich auch nach dem Löschen der ursprünglichen Nachricht abspielen.",
+    "es": "Si los subtítulos de la reunión dejan de cargarse, la aplicación vuelve a intentarlo. Puedes reproducir una grabación guardada en tu dispositivo aunque se haya eliminado el mensaje original.",
+    "fr": "Si le chargement des sous-titres de réunion se bloque, l’application réessaie automatiquement. Les enregistrements sauvegardés sur votre appareil restent lisibles après la suppression du message d’origine.",
+    "pt-BR": "Se o carregamento das legendas da reunião travar, o app tenta novamente. Você ainda pode reproduzir uma gravação salva no dispositivo após a exclusão da mensagem original.",
+    "ru": "Если загрузка субтитров встречи останавливается, приложение повторяет запрос. Сохранённую на устройстве запись можно воспроизвести даже после удаления исходного сообщения.",
+    "zh-CN": "会议字幕加载停滞时，应用会自动重试。即使原消息已删除，仍可播放保存在设备上的录音。"
   }
 }
