@@ -1,30 +1,30 @@
 {
-  "version": "0.3.77",
-  "notes": "Meeting captions now retry if loading stalls. You can still play a recording saved on your device after its original message is deleted.",
-  "pub_date": "2026-12-05T07:50:54.895439+00:00",
+  "version": "0.3.78",
+  "notes": "Open a meeting in a new window to see its captions expanded. Use the expand and restore controls in that window. Summary citations take you to the matching transcript in the same window.",
+  "pub_date": "2026-12-06T15:48:57.072716+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDdyL3EyWmRwa2U0bEpxZHlTNUtnUGlFb3hLempZU0tmOCs5Rm0zdGlXbkxhQzBBWktCQzZHMjBFdEZQaDZsSklDbGFFVjc5MHRocGN1OElaZlR1NWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM2ODI0CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc3X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzcKeWUvQU82RUtmME52eTNiSEJtNFB5SEdJazNHQiszdWV5SjVLMHBHS3JNU3NKSHovcXdoWXBiN0g2eUxGTnFkOUhzeE5oTUVSNTd1Z01DeE9nOTVnQ2c9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.77/BizCrush-Tauri_0.3.77_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHczTHhJUFVzQnFNU3pRZmVhVE1WVnBQa01rY2krKzI0OHlIZ1dKTDR1MTdTZVdCNTUxLzFZMUxuMzRtRThNRFZ1VFY4ZDMyR2YzbnJJREhVSFZVckFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcwNjEwCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc4X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzgKQmhlN2VYTWs1L2ladENMVnV0NDIyU3A1QkdIVTlRY3g4VXNtZUNFVWtBcjF6eXBpRkJtamNTUXN2S0FFajNRTDZ5SXI0RU5zZmhMT2RBUXFNTk16Q3c9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.78/BizCrush-Tauri_0.3.78_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC92UTBsV3J1L213OUlxdkpIc1FDZGdWLzJodXVvM0pyZ3A3OUVIeHVWRWFsVDRNSnpBS3VNYUdKR1BWekxIb2pXVjMrTmYyWFV3V1FPOWdYdmRLRVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3MDIxCWZpbGU6Qml6Q3J1c2hfMC4zLjc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzcKOFBtUUU1bFZXcWVYUVB3a0ptcUtnNlgxZXZHdUlHQkt2K1R1dXlGYWhGcW5lNklNUHF3eGw2YklxRU01NnFvMFcyUG5HQnpDZjZRdVJ0cnlaMXpSQ0E9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.77/BizCrush_0.3.77_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBYLzBhY1h5blc4QXk1MGxQTU16UFFPRmIvb3lSNnFxclpCeXFjWVk5RnJ3eDArbmxyZVdqeGNOVStjYUxZMVF5dUkvd3pJS3YzZm83ekJTZGEzandZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcyMTA5CWZpbGU6Qml6Q3J1c2hfMC4zLjc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzgKZStjdXFua1F5cCtFUmxsOWhpRGpUcW5nMEJURThRTUhvbGpEbnU5TTRoelU5QmdWc2RsYXJRQzltcFZ3cUE0WG13WGsybU9SdURuRnU4aHdDQzE2REE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.78/BizCrush_0.3.78_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDZSSmFheUVLQW91UUxyc0oyU0ZYa0o5OTJpREo0Ri83K3krZGVyRzBjK3dEaFZNblRmQWRlM3N1RGN4SGRRS0ZIUFFYTUxQUFY0Wkd2MWV1U3A4L0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3MDE2CWZpbGU6Qml6Q3J1c2hfMC4zLjc3X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43NwpvMTEybWVXL2U2ZDVTVVJVaEtlSUFvOENTN3ozaFYwVS9RbjNpUWxyM0V0U1VvR2F3azUxVWVVSEVYU2Vkd2l1QnZ5WkN4TzVPMk56RnhRZmZJU0FEdz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.77/BizCrush_0.3.77_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDdjNCtRTGRkemhTYnEwOEZBYnBERDJ4WHJlWVBySmNSQzdYNmZqWEoyMkYwSHJjRnFNRUVjejdZN3FleG9pbC9ydjVVUTI2V3Z5VUFGRzB2ZnNEU2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcxNDM3CWZpbGU6Qml6Q3J1c2hfMC4zLjc4X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43OAowQzFja0lFaUtsNDByd0hRaGsyV3BPdXlPYkhoL1JxcmFRVnU3RS81dHQyaCtyRXlRS1N2VldPUEpGQWdmMXR6bVlUV0dpYXpwNytlN1VqYTRtK3hCQT09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.78/BizCrush_0.3.78_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "회의 자막을 불러오다 연결이 멈추면 자동으로 다시 시도합니다. 원본 메시지를 삭제한 뒤에도 기기에 저장된 녹음을 재생할 수 있습니다.",
-    "en": "Meeting captions now retry if loading stalls. You can still play a recording saved on your device after its original message is deleted.",
-    "ja": "会議の字幕の読み込みが止まると自動で再試行します。元のメッセージを削除した後も、端末に保存した録音を再生できます。",
-    "de": "Wenn das Laden der Meeting-Untertitel stockt, versucht die App es erneut. Auf dem Gerät gespeicherte Aufnahmen lassen sich auch nach dem Löschen der ursprünglichen Nachricht abspielen.",
-    "es": "Si los subtítulos de la reunión dejan de cargarse, la aplicación vuelve a intentarlo. Puedes reproducir una grabación guardada en tu dispositivo aunque se haya eliminado el mensaje original.",
-    "fr": "Si le chargement des sous-titres de réunion se bloque, l’application réessaie automatiquement. Les enregistrements sauvegardés sur votre appareil restent lisibles après la suppression du message d’origine.",
-    "pt-BR": "Se o carregamento das legendas da reunião travar, o app tenta novamente. Você ainda pode reproduzir uma gravação salva no dispositivo após a exclusão da mensagem original.",
-    "ru": "Если загрузка субтитров встречи останавливается, приложение повторяет запрос. Сохранённую на устройстве запись можно воспроизвести даже после удаления исходного сообщения.",
-    "zh-CN": "会议字幕加载停滞时，应用会自动重试。即使原消息已删除，仍可播放保存在设备上的录音。"
+    "ko": "PC 메인 회의 화면에서 ‘새 창’을 누르면 자막이 확장된 회의 창이 열립니다. 이 창에서만 자막을 복원하거나 다시 확장할 수 있습니다. 요약의 출처를 눌러도 같은 창에서 해당 발언으로 이동합니다.",
+    "en": "Open a meeting in a new window to see its captions expanded. Use the expand and restore controls in that window. Summary citations take you to the matching transcript in the same window.",
+    "ja": "メイン画面から会議を新しいウィンドウで開くと、字幕が拡大表示されます。新しいウィンドウ内で字幕を元に戻したり、再び拡大したりできます。要約の出典を選ぶと、同じウィンドウで該当の発言に移動します。",
+    "de": "Öffnen Sie ein Meeting in einem neuen Fenster, um die Untertitel vergrößert zu sehen. Dort können Sie die Ansicht zurücksetzen oder erneut vergrößern. Quellen im Protokoll führen im selben Fenster zur passenden Textstelle.",
+    "es": "Al abrir una reunión en una ventana nueva, los subtítulos aparecen ampliados. En esa ventana puedes restaurar la vista o ampliarla de nuevo. Las citas del resumen llevan al fragmento correspondiente en la misma ventana.",
+    "fr": "Ouvrez une réunion dans une nouvelle fenêtre pour afficher les sous-titres en grand. Vous pouvez y rétablir la vue ou agrandir à nouveau les sous-titres. Les références du résumé mènent au passage correspondant dans la même fenêtre.",
+    "pt-BR": "Ao abrir uma reunião em uma nova janela, as legendas aparecem ampliadas. Nessa janela, você pode restaurar a visualização ou ampliá-la novamente. As referências do resumo levam ao trecho correspondente na mesma janela.",
+    "ru": "При открытии встречи в отдельном окне субтитры сразу отображаются в расширенном виде. В этом окне можно вернуть обычный вид или снова развернуть субтитры. Ссылки из сводки ведут к нужной реплике в том же окне.",
+    "zh-CN": "从主界面在新窗口中打开会议时，字幕会自动展开。你可以在新窗口中还原或再次展开字幕。点击摘要中的引用即可在同一窗口跳转到对应发言。"
   }
 }
