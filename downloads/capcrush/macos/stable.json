@@ -1,16 +1,16 @@
 {
-  "version": "1.1.7",
-  "build": 10,
+  "version": "1.1.8",
+  "build": 11,
   "channel": "macos-stable",
-  "notes": "Live captions now show provisional words in lighter text. Confirmed portions brighten in place in the main window and floating captions. Visible lines stay in place as older caption history scrolls away.\n",
+  "notes": "The floating caption window now keeps all selected rows visible when you change the font size or vertical padding.\n",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.7/CapCrush_1.1.7_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVTQ2WTg3WGFuQjY3cnIxajlTQmxZb3dyeld3TUx2S0tWZFUxWTBRMitETWl5NGsyUEx5T2srSWRsMW9yY2FrMHRUbk45ZWttOUNYTk4zdTR1dzBpQ1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2NzAxCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS43Cm5WTUdWVThpSkFqYUZyN2tMRG9DNkFWYzlNc0dxeWtNSEU0SmFudkhrbjcxVG43YldtMllQbWw0ODQ0QjQ4dDdROVE3Mzl6Vzh1Nm5lY1BJMHVXSEFBPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.8/CapCrush_1.1.8_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVThXNkdScGllK3B1WEkyZnJZOXV2ZVhNY3pTcGUxK0QzMmF6cC9NUzU4NFhmWDlJUklKRy82Vk82WmZ1RnZQM05uSGYzUHcxZmdYS2c4MGNLZTBQbmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE4NzgwCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS44CmtmQ3YrQ3hGbFRNWldjWk52K0dOZGUzUnV3V3htTWFRZTc1SFEvajg5eE9IZG9BYzg0QXQ2enZWNFM3dVBjNUNVeDRRZzlFeTA5OXNkcklraUxiZ0FnPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.7/CapCrush_1.1.7_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVTF2TWxheE0zL2M0WS8zUHMrQzNzOUtDNGRKYTMrVklBSzQvanVEdy95cG8vZnhCUnE2RDg5b09aZ2t4WVlFZWcyaU1DVWU2bmFGMWxQM3FTcTRwTXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2OTgxCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS43ClNYTVl1T0VCdG9uaHVic1BVMm4zTEF0SENjeFBtcTludVRod2s5VHAvNDgrQUtGMmJlbVUzQU1nNmFvWG9aVzdkWVpwcnR5SnJvV0srZmprUlBMcEJBPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.8/CapCrush_1.1.8_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVTZOSy9kcTFQcHkyNEpYVGdwc25WKzJHNm13elB3TVFFbVgxREg3ZGlIQVlHQWVnNkdUd1F4SkJHL3ZCME1wZGkwYnd0MzJ0OE1lMFRpNzBtKzEzZHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5MDM1CWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS44CkVySVBwMTBEVnZIdUpXTSt2bG1qVzJsSytMK1ZrTUxzMUJoYXhWdjZiVXFBaC9sUGhiaDNJUHA2VHBGdlRVbDI3R3NzaE1NbUMzTFRCSlFGVTlvdUNBPT0K"
     }
   }
 }
