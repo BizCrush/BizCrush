@@ -1,30 +1,30 @@
 {
-  "version": "0.3.78",
-  "notes": "Open a meeting in a new window to see its captions expanded. Use the expand and restore controls in that window. Summary citations take you to the matching transcript in the same window.",
-  "pub_date": "2026-12-06T15:48:57.072716+00:00",
+  "version": "0.3.79",
+  "notes": "The device control window keeps the order it loads with. Newly connected devices appear at the bottom of the list.",
+  "pub_date": "2026-12-09T05:09:04.899298+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHczTHhJUFVzQnFNU3pRZmVhVE1WVnBQa01rY2krKzI0OHlIZ1dKTDR1MTdTZVdCNTUxLzFZMUxuMzRtRThNRFZ1VFY4ZDMyR2YzbnJJREhVSFZVckFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcwNjEwCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc4X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzgKQmhlN2VYTWs1L2ladENMVnV0NDIyU3A1QkdIVTlRY3g4VXNtZUNFVWtBcjF6eXBpRkJtamNTUXN2S0FFajNRTDZ5SXI0RU5zZmhMT2RBUXFNTk16Q3c9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.78/BizCrush-Tauri_0.3.78_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDJsZnpRNENPU2lIbGF6YlJnamZCYy9wK0xHeEYwVjVWM2hKeG1PMUNTL3R6dGg5cmRTY285eFc4aVpDKy9PbzQzS1lYY1ZyQkdSOUNxTWU4WUpyU0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkxMDQyCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc5X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzkKSVprNjBuUEo3LzNHZzZUMnh2R1I1dWlTbTlqcklabnVZTHhITDdPWEdGZE1MQnkvZG1HUFprMVluRzA3RkVhcWo3MFQvZmpwa3RCSzB3L3lUcXZBRGc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.79/BizCrush-Tauri_0.3.79_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBYLzBhY1h5blc4QXk1MGxQTU16UFFPRmIvb3lSNnFxclpCeXFjWVk5RnJ3eDArbmxyZVdqeGNOVStjYUxZMVF5dUkvd3pJS3YzZm83ekJTZGEzandZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcyMTA5CWZpbGU6Qml6Q3J1c2hfMC4zLjc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzgKZStjdXFua1F5cCtFUmxsOWhpRGpUcW5nMEJURThRTUhvbGpEbnU5TTRoelU5QmdWc2RsYXJRQzltcFZ3cUE0WG13WGsybU9SdURuRnU4aHdDQzE2REE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.78/BizCrush_0.3.78_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDh4YVI5dUlUcWdJOGYwWGNTSXZMZTlqMDZmMWoxVGxmVTVyVEJIaStIM0lWWkJMRGhXa0hQaUNyZGJyWmRXNDRCL1IrZS9iVDlQTHFRMzJKaVJCZ2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkyMjQzCWZpbGU6Qml6Q3J1c2hfMC4zLjc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzkKQURqS0dvTlJtd05CZ21BTjFBRlpia0o3ZlIwZnBQVHRnNmkwZm9TRUEyQXY1a1JFdlhXZGp3c28vV3djM204SXpyb09GeFI3OWRTdnNJOVJBNzBBQUE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.79/BizCrush_0.3.79_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDdjNCtRTGRkemhTYnEwOEZBYnBERDJ4WHJlWVBySmNSQzdYNmZqWEoyMkYwSHJjRnFNRUVjejdZN3FleG9pbC9ydjVVUTI2V3Z5VUFGRzB2ZnNEU2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTcxNDM3CWZpbGU6Qml6Q3J1c2hfMC4zLjc4X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43OAowQzFja0lFaUtsNDByd0hRaGsyV3BPdXlPYkhoL1JxcmFRVnU3RS81dHQyaCtyRXlRS1N2VldPUEpGQWdmMXR6bVlUV0dpYXpwNytlN1VqYTRtK3hCQT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.78/BizCrush_0.3.78_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDA4TklwR3RtVUsyMEpzNHVwVHIyN1BMdFV2aVVtV0wwamxabTcrbG9CMEtxcWlCOWZKTFUxS1ArUHhCd2oyNGZWQXJKdlREQ05vTlo5VnVPMitJTHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkyOTEzCWZpbGU6Qml6Q3J1c2hfMC4zLjc5X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43OQpoTTJRTm1YeUFyUEszUEVxYkZ4NTRIU05zZUZocWE5aEFlSXZZZVdzNjJVRFZXSzl3ZnFzUlpsQWlJWEJtNEEyODRNL2laRW0vTHlWeGVEZzA3enRBdz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.79/BizCrush_0.3.79_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "PC 메인 회의 화면에서 ‘새 창’을 누르면 자막이 확장된 회의 창이 열립니다. 이 창에서만 자막을 복원하거나 다시 확장할 수 있습니다. 요약의 출처를 눌러도 같은 창에서 해당 발언으로 이동합니다.",
-    "en": "Open a meeting in a new window to see its captions expanded. Use the expand and restore controls in that window. Summary citations take you to the matching transcript in the same window.",
-    "ja": "メイン画面から会議を新しいウィンドウで開くと、字幕が拡大表示されます。新しいウィンドウ内で字幕を元に戻したり、再び拡大したりできます。要約の出典を選ぶと、同じウィンドウで該当の発言に移動します。",
-    "de": "Öffnen Sie ein Meeting in einem neuen Fenster, um die Untertitel vergrößert zu sehen. Dort können Sie die Ansicht zurücksetzen oder erneut vergrößern. Quellen im Protokoll führen im selben Fenster zur passenden Textstelle.",
-    "es": "Al abrir una reunión en una ventana nueva, los subtítulos aparecen ampliados. En esa ventana puedes restaurar la vista o ampliarla de nuevo. Las citas del resumen llevan al fragmento correspondiente en la misma ventana.",
-    "fr": "Ouvrez une réunion dans une nouvelle fenêtre pour afficher les sous-titres en grand. Vous pouvez y rétablir la vue ou agrandir à nouveau les sous-titres. Les références du résumé mènent au passage correspondant dans la même fenêtre.",
-    "pt-BR": "Ao abrir uma reunião em uma nova janela, as legendas aparecem ampliadas. Nessa janela, você pode restaurar a visualização ou ampliá-la novamente. As referências do resumo levam ao trecho correspondente na mesma janela.",
-    "ru": "При открытии встречи в отдельном окне субтитры сразу отображаются в расширенном виде. В этом окне можно вернуть обычный вид или снова развернуть субтитры. Ссылки из сводки ведут к нужной реплике в том же окне.",
-    "zh-CN": "从主界面在新窗口中打开会议时，字幕会自动展开。你可以在新窗口中还原或再次展开字幕。点击摘要中的引用即可在同一窗口跳转到对应发言。"
+    "ko": "기기 제어 창은 처음 불러온 순서를 유지합니다. 새로 연결된 기기는 목록 맨 아래에 표시됩니다.",
+    "en": "The device control window keeps the order it loads with. Newly connected devices appear at the bottom of the list.",
+    "ja": "デバイス操作ウィンドウは最初に読み込んだ順序を維持します。新しく接続したデバイスはリストの末尾に表示されます。",
+    "de": "Das Fenster zur Gerätesteuerung behält die ursprüngliche Reihenfolge bei. Neu verbundene Geräte erscheinen am Ende der Liste.",
+    "es": "La ventana de control de dispositivos conserva el orden inicial. Los dispositivos recién conectados aparecen al final de la lista.",
+    "fr": "La fenêtre de contrôle des appareils conserve l’ordre de chargement initial. Les nouveaux appareils connectés apparaissent en bas de la liste.",
+    "pt-BR": "A janela de controle de dispositivos mantém a ordem inicial. Os dispositivos recém-conectados aparecem no fim da lista.",
+    "ru": "Окно управления устройствами сохраняет исходный порядок. Новые подключённые устройства появляются в конце списка.",
+    "zh-CN": "设备控制窗口会保留首次加载时的顺序。新连接的设备会显示在列表末尾。"
   }
 }
