@@ -1,16 +1,16 @@
 {
-  "version": "1.1.6",
-  "build": 9,
+  "version": "1.1.7",
+  "build": 10,
   "channel": "windows-stable",
-  "notes": "자막에서 최대 네 명의 발언자를 더 쉽게 구분할 수 있습니다. 자막 화면과 가입 동의 안내를 다듬고 번역을 개선했습니다.\n\nIt is easier to tell up to four speakers apart in captions. We also updated the caption screens, clarified the account agreements, and improved translations.\n",
+  "notes": "Live captions now show provisional words in lighter text. Confirmed portions brighten in place in the main window and floating captions. Visible lines stay in place as older caption history scrolls away.\n",
   "platforms": {
     "windows-aarch64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.6/CapCrush_1.1.6_windows-aarch64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWmlPTUx2NEZuVSs3TnRTL2tBMStzWElndmErS2pDVVg4VWgydjYyOWRpTWVHUE1kRVpDN2pINDk4cWpreWk1YndEVlJxejVjU1h3NjNSbmg4WVhDTUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA5MTIxCWZpbGU6Q2FwQ3J1c2hfMS4xLjZfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjYKYW9qZy8xNU9VY1p0dmp2MlZRU0VDNG1FVnZiNXZqWG5xa3hia1ZEd2FKd29FbTVOaXJyMXJNUy93UXVBeGswell0SWFBS0h5TEVwdFh5RGcyaVJ4QVE9PQo="
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.7/CapCrush_1.1.7_windows-aarch64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWmdGdGhraTJMOGVVMVRQaVExZEJaNVZ0SkY0WXZ6eTgxZXl4aWp4TE8zRmVWc3oyUkVSTFVITzJNcTZhMGtWdFNCVWI4azdKWFNlMVYwY0xBVi8xUlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE3NDAzCWZpbGU6Q2FwQ3J1c2hfMS4xLjdfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjcKVmJDRldVN2FJRXJzV2hkRDlnRmFwaWhhNlRCY2o3WG1OSUQrQlBXNlpscmFCY0F1T3lBejJySzN3aVQ5cWV3dXJNb0RZL2dmSWpYdGxzdDRSVXpmQ2c9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.6/CapCrush_1.1.6_windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWm1hQ0hOOG9lMkFxNGpZVXlHVm9WZ0FObXhNWGs3TVdZWVVwMlBvRzkzbktGSlI0VGhFMmdIQVJHYjhPN0ZEWHJBUTJpZmVid1ExTGR5RXZEcVlSQ0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA5NDg1CWZpbGU6Q2FwQ3J1c2hfMS4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS42CmRHb09Kejc3Q2hyS3JvTEYyNmNOWDJNVkJzZHVWdG1rMjJIYlJLODRHT2RLWXpWcXRiaERyMnB3c3lyQmdCM2hEWlZwbWM3V3ovazJKUkhrckRVQ0NRPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.7/CapCrush_1.1.7_windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWnNFZ0ZMcHJxMDQrTWY1VXJkMEVIMVlRcndvc3pNWERkSHViSHBNTWg4azlON1NHTUpEOUg3TnlndmlNdmN0K1RmM2xwOHFZL0wyRmZnZXZXa2xOa2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE3OTAyCWZpbGU6Q2FwQ3J1c2hfMS4xLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS43ClorRndvK21yNFUzZEY5dndXYXV0SldVcFNtMGZXVi9KTWNDeGRnRzZJaFE1M3JEOW5CQ2swTEZpbEFjSlFTV3ZzK3dEUFlycXZmNVFqR0JBSTRTa0R3PT0K"
     }
   }
 }
