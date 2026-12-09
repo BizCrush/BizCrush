@@ -1,16 +1,16 @@
 {
-  "version": "1.1.6",
-  "build": 9,
+  "version": "1.1.7",
+  "build": 10,
   "channel": "macos-stable",
-  "notes": "Mac 계정 화면에서 Google 또는 Apple 계정으로 로그인할 수 있습니다. 자막의 화자 구분과 번역도 개선했습니다.\n\nYou can now sign in with Google or Apple from the Mac account screen. This release also improves speaker identification in captions and updates translations.\n",
+  "notes": "Live captions now show provisional words in lighter text. Confirmed portions brighten in place in the main window and floating captions. Visible lines stay in place as older caption history scrolls away.\n",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.6/CapCrush_1.1.6_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVStBdHhqRFlBREpkSDR4RlFieW9tMngvbm15VFlsYWZJV054VTFLUW1nTThaQkZHRWJmUGtQNVdVMjlUQ0ZYV21rVDdDeVFqazFOSUhXcTZycE5aS1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA4NDkxCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS42CkcvUUlwaDRUTnNUUzNTU3dUdHB1blBjdFBiNnZuaGl1Tno5bUYwOXErMUNlMkVYTVpWYVpKY1NnNUlmSDNtcnBjUlMyUmpaNjEwLy9MSmdtRUk0VERRPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.7/CapCrush_1.1.7_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVTQ2WTg3WGFuQjY3cnIxajlTQmxZb3dyeld3TUx2S0tWZFUxWTBRMitETWl5NGsyUEx5T2srSWRsMW9yY2FrMHRUbk45ZWttOUNYTk4zdTR1dzBpQ1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2NzAxCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS43Cm5WTUdWVThpSkFqYUZyN2tMRG9DNkFWYzlNc0dxeWtNSEU0SmFudkhrbjcxVG43YldtMllQbWw0ODQ0QjQ4dDdROVE3Mzl6Vzh1Nm5lY1BJMHVXSEFBPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.6/CapCrush_1.1.6_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVS9LamhZdnZvVk1QWGFZamZ1Z0o1VFBOakpnYWd2UGt1Z0dZWEJhZks1T0JWSmJOZWVlVFRpZnNtM25GRVBTeVYrT3RpWmFBRU9PbWhUNnVRRmFBNEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA4ODU3CWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS42CndnMnJUN1dFTDlJVUhmN0NYdjVrSnM3dTZFc1gySnFlNkh0OTVzSEpxVXBjNUF4SzlRZFlERHFKemxhL0h3L1VDWW52d2UrZzQ5UFBDRldKWU1QZ0R3PT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.7/CapCrush_1.1.7_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVTF2TWxheE0zL2M0WS8zUHMrQzNzOUtDNGRKYTMrVklBSzQvanVEdy95cG8vZnhCUnE2RDg5b09aZ2t4WVlFZWcyaU1DVWU2bmFGMWxQM3FTcTRwTXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE2OTgxCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS43ClNYTVl1T0VCdG9uaHVic1BVMm4zTEF0SENjeFBtcTludVRod2s5VHAvNDgrQUtGMmJlbVUzQU1nNmFvWG9aVzdkWVpwcnR5SnJvV0srZmprUlBMcEJBPT0K"
     }
   }
 }
