@@ -1,30 +1,23 @@
 {
-  "version": "0.3.79",
-  "notes": "The device control window keeps the order it loads with. Newly connected devices appear at the bottom of the list.",
-  "pub_date": "2026-12-09T05:09:04.899298+00:00",
+  "version": "0.3.80",
+  "notes": "Plan and usage shows the next monthly token refill separately from the next billing date. Live transcription reconnects after interruptions while the recording continues.",
+  "pub_date": "2026-12-10T08:53:16.022633+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDJsZnpRNENPU2lIbGF6YlJnamZCYy9wK0xHeEYwVjVWM2hKeG1PMUNTL3R6dGg5cmRTY285eFc4aVpDKy9PbzQzS1lYY1ZyQkdSOUNxTWU4WUpyU0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkxMDQyCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjc5X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzkKSVprNjBuUEo3LzNHZzZUMnh2R1I1dWlTbTlqcklabnVZTHhITDdPWEdGZE1MQnkvZG1HUFprMVluRzA3RkVhcWo3MFQvZmpwa3RCSzB3L3lUcXZBRGc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.79/BizCrush-Tauri_0.3.79_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHpQZ1NVK091VUdEK2NBOUZPTFJoM1BjeVZLYlU4VERPV2FCUEQwbWhNU0ZNSkZIZWZ5bVVXenNPV0hwM29HdDlJVWNIWmg5UGZKYXVmNUg2Z0dReGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyMjg4CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjgwX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODAKNTdoclJsYVJZRWRnTWQrL3ZFeHFEVmVzOU9BUUZwZ3ZYL3h0ZDg5MWVYeG5pbWJZeDJsd2ZLZTd0cWdsbE9xOHU1VWswQ0lCV29FTWI1VHVEanArREE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.80/BizCrush-Tauri_0.3.80_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDh4YVI5dUlUcWdJOGYwWGNTSXZMZTlqMDZmMWoxVGxmVTVyVEJIaStIM0lWWkJMRGhXa0hQaUNyZGJyWmRXNDRCL1IrZS9iVDlQTHFRMzJKaVJCZ2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkyMjQzCWZpbGU6Qml6Q3J1c2hfMC4zLjc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuNzkKQURqS0dvTlJtd05CZ21BTjFBRlpia0o3ZlIwZnBQVHRnNmkwZm9TRUEyQXY1a1JFdlhXZGp3c28vV3djM204SXpyb09GeFI3OWRTdnNJOVJBNzBBQUE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.79/BizCrush_0.3.79_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDk3ZGZkYldLOG05ZzZWUFd5ckR4SUpFdHNEZjBKVHJ3WVZ1YnhKdXo0Mjc2L2JhMTBqREpXaUxOVURhUFNWZXJvMmJnb0pJcHg3TXd1UWRhY3ZtVVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyMzk3CWZpbGU6Qml6Q3J1c2hfMC4zLjgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODAKQnU4WDcyekk3S2ZRUWtmeVJKTjNLalRYTDdieVAzZ25ReTZ4U2lkZUxTN2Nlblp6Y1N4bjFSdDMzT3crZm14SVU5eDYrcS9CTVZaSC9VTDNOWW9xQ3c9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.80/BizCrush_0.3.80_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDA4TklwR3RtVUsyMEpzNHVwVHIyN1BMdFV2aVVtV0wwamxabTcrbG9CMEtxcWlCOWZKTFUxS1ArUHhCd2oyNGZWQXJKdlREQ05vTlo5VnVPMitJTHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkyOTEzCWZpbGU6Qml6Q3J1c2hfMC4zLjc5X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy43OQpoTTJRTm1YeUFyUEszUEVxYkZ4NTRIU05zZUZocWE5aEFlSXZZZVdzNjJVRFZXSzl3ZnFzUlpsQWlJWEJtNEEyODRNL2laRW0vTHlWeGVEZzA3enRBdz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.79/BizCrush_0.3.79_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDRtVitWdlQ5TnNEUXpZVytWN2tlZmRuUEZ5bnJEc2RXRFFLOXlvQ0I2akVjY2YzQ3FpMWZsakNZUGY4RmVuSHZOQ25GdnFWNFZBVzhGQ0M1VVNiSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyNzU0CWZpbGU6Qml6Q3J1c2hfMC4zLjgwX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44MAp0U1YrZ0J2QVpwSjZOdnFMM2JkaERSblJMajYzWkhncnVmcjg1UEplUTZscUpmM1JFQWthVHJDYjF0NHNCeHY0d0l5cmNOckxnb0dROWNITVpjdG9EUT09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.80/BizCrush_0.3.80_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "기기 제어 창은 처음 불러온 순서를 유지합니다. 새로 연결된 기기는 목록 맨 아래에 표시됩니다.",
-    "en": "The device control window keeps the order it loads with. Newly connected devices appear at the bottom of the list.",
-    "ja": "デバイス操作ウィンドウは最初に読み込んだ順序を維持します。新しく接続したデバイスはリストの末尾に表示されます。",
-    "de": "Das Fenster zur Gerätesteuerung behält die ursprüngliche Reihenfolge bei. Neu verbundene Geräte erscheinen am Ende der Liste.",
-    "es": "La ventana de control de dispositivos conserva el orden inicial. Los dispositivos recién conectados aparecen al final de la lista.",
-    "fr": "La fenêtre de contrôle des appareils conserve l’ordre de chargement initial. Les nouveaux appareils connectés apparaissent en bas de la liste.",
-    "pt-BR": "A janela de controle de dispositivos mantém a ordem inicial. Os dispositivos recém-conectados aparecem no fim da lista.",
-    "ru": "Окно управления устройствами сохраняет исходный порядок. Новые подключённые устройства появляются в конце списка.",
-    "zh-CN": "设备控制窗口会保留首次加载时的顺序。新连接的设备会显示在列表末尾。"
+    "en": "Plan and usage shows the next monthly token refill separately from the next billing date. Live transcription reconnects after interruptions while the recording continues.",
+    "ko": "플랜 및 사용량에 다음 토큰 충전일과 다음 결제일을 각각 표시합니다. 녹음 중 연결이 끊기면 실시간 전사가 자동으로 다시 연결됩니다."
   }
 }
