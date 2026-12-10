@@ -1,23 +1,27 @@
 {
-  "version": "0.3.80",
-  "notes": "Plan and usage shows the next monthly token refill separately from the next billing date. Live transcription reconnects after interruptions while the recording continues.",
-  "pub_date": "2026-12-10T08:53:16.022633+00:00",
+  "version": "0.3.81",
+  "notes": "Improved live transcription and translation alignment so translated captions follow the original speech more reliably.",
+  "pub_date": "2026-12-10T15:47:24.986440+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHpQZ1NVK091VUdEK2NBOUZPTFJoM1BjeVZLYlU4VERPV2FCUEQwbWhNU0ZNSkZIZWZ5bVVXenNPV0hwM29HdDlJVWNIWmg5UGZKYXVmNUg2Z0dReGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyMjg4CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjgwX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODAKNTdoclJsYVJZRWRnTWQrL3ZFeHFEVmVzOU9BUUZwZ3ZYL3h0ZDg5MWVYeG5pbWJZeDJsd2ZLZTd0cWdsbE9xOHU1VWswQ0lCV29FTWI1VHVEanArREE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.80/BizCrush-Tauri_0.3.80_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdlSklJNDRTYzRhVmRyeFBnL2poSTd0UWh3NU1ybFlRQURyVEp0UHpKK3RGQ2lKVUxiZStMTXJrbnlsL2FiWDU1TFpabUVrZkF1a1hKSFVkOG9VTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE2ODE5CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjgxX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODEKTkVXMFd4b1FBRnZuU1Rhby9UbTNuT0NsbXpBMkk3Y1pQVEl6aGVZUUZyV2dEMzlBTG9WUlZvNEEzREFkM1JEdE54cEhYcjdwSm0rY1hGN29EVlpOQnc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.81/BizCrush-Tauri_0.3.81_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDk3ZGZkYldLOG05ZzZWUFd5ckR4SUpFdHNEZjBKVHJ3WVZ1YnhKdXo0Mjc2L2JhMTBqREpXaUxOVURhUFNWZXJvMmJnb0pJcHg3TXd1UWRhY3ZtVVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyMzk3CWZpbGU6Qml6Q3J1c2hfMC4zLjgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODAKQnU4WDcyekk3S2ZRUWtmeVJKTjNLalRYTDdieVAzZ25ReTZ4U2lkZUxTN2Nlblp6Y1N4bjFSdDMzT3crZm14SVU5eDYrcS9CTVZaSC9VTDNOWW9xQ3c9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.80/BizCrush_0.3.80_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDNKdVB4czRlQ2pvdTRRQWhnWnZjeFlpRWF5bmgxaTFxT2MvTTNZZmpxdFNORlpEMzBuVUN2ZlN6cklPckxMTHliMG9PRG1aaGtVckhra1hqZ3Z4NXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE3MDgwCWZpbGU6Qml6Q3J1c2hfMC4zLjgxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODEKZDc4UkV0QWlncCtBaE9YVGdPZ1VkZ0dsSk1MRnlrSm5OY1FKcW44R28wOXdjajNseFVVL1ZzMEw4aVRqbUdlQWMwU0tlWTlvemdpanVwQTlEM0tjQmc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.81/BizCrush_0.3.81_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDRtVitWdlQ5TnNEUXpZVytWN2tlZmRuUEZ5bnJEc2RXRFFLOXlvQ0I2akVjY2YzQ3FpMWZsakNZUGY4RmVuSHZOQ25GdnFWNFZBVzhGQ0M1VVNiSEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkyNzU0CWZpbGU6Qml6Q3J1c2hfMC4zLjgwX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44MAp0U1YrZ0J2QVpwSjZOdnFMM2JkaERSblJMajYzWkhncnVmcjg1UEplUTZscUpmM1JFQWthVHJDYjF0NHNCeHY0d0l5cmNOckxnb0dROWNITVpjdG9EUT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.80/BizCrush_0.3.80_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDhLam1RMGlpeFdLZnlqUlNRS05PQ2N2SDBSWDFZZm5MS1gySXQ1QlB1ZXJLRVBaZWRITDhSYlRnWjBGWTJ6ckQxTTBMYW9sWnhGbTdSd0tkcWRSYmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE3NjEwCWZpbGU6Qml6Q3J1c2hfMC4zLjgxX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44MQpIOHl4aVBKNVhCNWRHSlZ4WmVScUp1K29aYURYM3NaL1hidnROa2dBUmRpQ1hMUUE1MHl1UEJoVjFpZENhME5oT1JiUTBpYjZqalpMV1ZnaHZxQnFCUT09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.81/BizCrush_0.3.81_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "Plan and usage shows the next monthly token refill separately from the next billing date. Live transcription reconnects after interruptions while the recording continues.",
-    "ko": "플랜 및 사용량에 다음 토큰 충전일과 다음 결제일을 각각 표시합니다. 녹음 중 연결이 끊기면 실시간 전사가 자동으로 다시 연결됩니다."
+    "en": "Improved live transcription and translation alignment so translated captions follow the original speech more reliably.",
+    "ko": "라이브 녹화에서 원문 발화와 번역 자막이 더 정확하게 연결되도록 개선했습니다.",
+    "ja": "ライブ文字起こしで、原文の発話と翻訳字幕がより正確に対応するよう改善しました。",
+    "de": "Live-Transkripte und übersetzte Untertitel werden der ursprünglichen Sprache jetzt zuverlässiger zugeordnet.",
+    "fr": "Les sous-titres traduits sont désormais mieux alignés sur les interventions originales pendant la transcription en direct.",
+    "es": "Mejoramos la sincronización entre el habla original y los subtítulos traducidos durante la transcripción en directo."
   }
 }
