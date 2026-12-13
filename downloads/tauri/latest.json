@@ -1,27 +1,27 @@
 {
-  "version": "0.3.81",
-  "notes": "Improved live transcription and translation alignment so translated captions follow the original speech more reliably.",
-  "pub_date": "2026-12-10T15:47:24.986440+00:00",
+  "version": "0.3.82",
+  "notes": "This update improves app security and reliability.",
+  "pub_date": "2026-12-13T09:22:38.000353+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdlSklJNDRTYzRhVmRyeFBnL2poSTd0UWh3NU1ybFlRQURyVEp0UHpKK3RGQ2lKVUxiZStMTXJrbnlsL2FiWDU1TFpabUVrZkF1a1hKSFVkOG9VTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE2ODE5CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjgxX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODEKTkVXMFd4b1FBRnZuU1Rhby9UbTNuT0NsbXpBMkk3Y1pQVEl6aGVZUUZyV2dEMzlBTG9WUlZvNEEzREFkM1JEdE54cEhYcjdwSm0rY1hGN29EVlpOQnc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.81/BizCrush-Tauri_0.3.81_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDFwQTZRaWxaMktGRWw2ZmpRMytHYnpEWk5DWXZ0Y0RxelVsWFlKZHNtdWNKb1pzK2hBSkFuYkRJeTBndG5HRUtxZVlkRy9Ga0J5WmF3UXhPeHBEZ0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUyMzkyCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjgyX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODIKMFZ6dnY5OE1VcHdNWUVrT0JzdHNpaC80KzEwMVpldWJyamc5UVpPa2loYVM5VkFlMHM0WFdMK2pqQkpta050ODM3MlJLVkFEeitjMmpxQTFHa0ZwRGc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.82/BizCrush-Tauri_0.3.82_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDNKdVB4czRlQ2pvdTRRQWhnWnZjeFlpRWF5bmgxaTFxT2MvTTNZZmpxdFNORlpEMzBuVUN2ZlN6cklPckxMTHliMG9PRG1aaGtVckhra1hqZ3Z4NXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE3MDgwCWZpbGU6Qml6Q3J1c2hfMC4zLjgxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODEKZDc4UkV0QWlncCtBaE9YVGdPZ1VkZ0dsSk1MRnlrSm5OY1FKcW44R28wOXdjajNseFVVL1ZzMEw4aVRqbUdlQWMwU0tlWTlvemdpanVwQTlEM0tjQmc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.81/BizCrush_0.3.81_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcCtQSU9XU2RMb1c3NUMvVEJySnJjLzZzUG91NlNhL1Y5bVEyMG9OVnh2NnRQRXZEelhLa3pBek1NeEVZTFVKVnJKWXZ4QisyM2VBMmMwUk9SVEVkc3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUzNzEzCWZpbGU6Qml6Q3J1c2hfMC4zLjgyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODIKdmkyeXlPMmRDOHlRNVNoMVlSTkNzcjQxK2IxZk5CUTBlbHpEaXhzK3hFd1hrRG03WklXWGhGU3BmR1krSmxCdUptVFdtVnZCMHlpTklyZDZBSk9uQnc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.82/BizCrush_0.3.82_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDhLam1RMGlpeFdLZnlqUlNRS05PQ2N2SDBSWDFZZm5MS1gySXQ1QlB1ZXJLRVBaZWRITDhSYlRnWjBGWTJ6ckQxTTBMYW9sWnhGbTdSd0tkcWRSYmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE3NjEwCWZpbGU6Qml6Q3J1c2hfMC4zLjgxX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44MQpIOHl4aVBKNVhCNWRHSlZ4WmVScUp1K29aYURYM3NaL1hidnROa2dBUmRpQ1hMUUE1MHl1UEJoVjFpZENhME5oT1JiUTBpYjZqalpMV1ZnaHZxQnFCUT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.81/BizCrush_0.3.81_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDhzTmF3Qnk4VUJ1YzF5d2FvcFQ5cW9RSkxmdGJJUUNMUkpHMnk1N0tuTTZYNE0xZ284Z3hDK1VkSHlWVUlQRmIxcXpaSTRxRjl3K0Z6RmV1MVFySGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUzMzAxCWZpbGU6Qml6Q3J1c2hfMC4zLjgyX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44MgpndzdWbXhndS9XZGdiRXZJVnZUdHVnVHpGNFc2a3lpUjBxQ01vdkt0bGgxaTVUV0p3alVvZ0U0cjJkNWhvNzVNU0ZvNmZ3NC9JL2JVeGFncnUzbk9Bdz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.82/BizCrush_0.3.82_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "Improved live transcription and translation alignment so translated captions follow the original speech more reliably.",
-    "ko": "라이브 녹화에서 원문 발화와 번역 자막이 더 정확하게 연결되도록 개선했습니다.",
-    "ja": "ライブ文字起こしで、原文の発話と翻訳字幕がより正確に対応するよう改善しました。",
-    "de": "Live-Transkripte und übersetzte Untertitel werden der ursprünglichen Sprache jetzt zuverlässiger zugeordnet.",
-    "fr": "Les sous-titres traduits sont désormais mieux alignés sur les interventions originales pendant la transcription en direct.",
-    "es": "Mejoramos la sincronización entre el habla original y los subtítulos traducidos durante la transcripción en directo."
+    "en": "This update improves app security and reliability.",
+    "ko": "앱 보안과 안정성을 개선했습니다.",
+    "ja": "アプリのセキュリティと安定性を改善しました。",
+    "es": "Mejoramos la seguridad y la estabilidad de la aplicación.",
+    "fr": "Nous avons amélioré la sécurité et la stabilité de l’application.",
+    "de": "Wir haben die Sicherheit und Stabilität der App verbessert."
   }
 }
