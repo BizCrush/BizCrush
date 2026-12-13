@@ -1,27 +1,30 @@
 {
-  "version": "0.3.82",
-  "notes": "This update improves app security and reliability.",
-  "pub_date": "2026-12-13T09:22:38.000353+00:00",
+  "version": "0.3.83",
+  "notes": "Improved microphone reconnection during recording on Windows, including support for audio interfaces with multiple input channels.",
+  "pub_date": "2026-12-13T15:22:58.632784+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDFwQTZRaWxaMktGRWw2ZmpRMytHYnpEWk5DWXZ0Y0RxelVsWFlKZHNtdWNKb1pzK2hBSkFuYkRJeTBndG5HRUtxZVlkRy9Ga0J5WmF3UXhPeHBEZ0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUyMzkyCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjgyX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODIKMFZ6dnY5OE1VcHdNWUVrT0JzdHNpaC80KzEwMVpldWJyamc5UVpPa2loYVM5VkFlMHM0WFdMK2pqQkpta050ODM3MlJLVkFEeitjMmpxQTFHa0ZwRGc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.82/BizCrush-Tauri_0.3.82_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDhjSmQwblhDcndqUXdMWFRsYmtDRDFYZlBEU0I1ZmdsWFdPUnpHZEJZNGZjaUZ2dW5vTkl6TmJtNkdxWEM3bWV2Y1BOaXAyV0o1NWJQelh6d0w4UEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0ODAzCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjgzX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODMKMDc2akYxRlFpUFk5M0tXNnNCZjN3SjBDNmRGZllZc1BVSXN0UUl5eVJWbld4cEJCbDJYMTRwWWg0Vkhvdzg2cGtEZWhmMkgzSm14STN0dWdWSXlsRGc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.83/BizCrush-Tauri_0.3.83_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcCtQSU9XU2RMb1c3NUMvVEJySnJjLzZzUG91NlNhL1Y5bVEyMG9OVnh2NnRQRXZEelhLa3pBek1NeEVZTFVKVnJKWXZ4QisyM2VBMmMwUk9SVEVkc3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUzNzEzCWZpbGU6Qml6Q3J1c2hfMC4zLjgyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODIKdmkyeXlPMmRDOHlRNVNoMVlSTkNzcjQxK2IxZk5CUTBlbHpEaXhzK3hFd1hrRG03WklXWGhGU3BmR1krSmxCdUptVFdtVnZCMHlpTklyZDZBSk9uQnc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.82/BizCrush_0.3.82_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdoYkhOdVdSbzU0UHNHWXF0SUJSV1B5VHNLS1RvVGJrZll1MjRvVzJKZ1d1UUpKdGVHd1NNODl6Z09VakVybzlybkRJOURRcHFsMG80bkhpcVJQWXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc1MzQzCWZpbGU6Qml6Q3J1c2hfMC4zLjgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODMKKzlDVFFZZHVCaFQ3LytxL3h2NmsrOHVlSzJGRi9vOEdZT2p6d0VtUXdYaWk4YWIvKzd5M290ZWpJcW9rOC9FeUEzYlhMemNFcXNWRm1WR0ZDWE1yQmc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.83/BizCrush_0.3.83_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDhzTmF3Qnk4VUJ1YzF5d2FvcFQ5cW9RSkxmdGJJUUNMUkpHMnk1N0tuTTZYNE0xZ284Z3hDK1VkSHlWVUlQRmIxcXpaSTRxRjl3K0Z6RmV1MVFySGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUzMzAxCWZpbGU6Qml6Q3J1c2hfMC4zLjgyX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44MgpndzdWbXhndS9XZGdiRXZJVnZUdHVnVHpGNFc2a3lpUjBxQ01vdkt0bGgxaTVUV0p3alVvZ0U0cjJkNWhvNzVNU0ZvNmZ3NC9JL2JVeGFncnUzbk9Bdz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.82/BizCrush_0.3.82_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC8vSHdBR0RCVWw3LzBsaVRTRlZTZ01qMUNzSjl1d0NzTFFSKzdCMEkyVDVtK2tVTENST1E5R2hoUlo5dDlFaU5FRVhmV2wvS1RtZk1scUpINFluNEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0OTkxCWZpbGU6Qml6Q3J1c2hfMC4zLjgzX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44MwpXMytNUTlGQ3BjQnA5UWRicm1iQkNGZjZhSm1lSXVXRkQ1S3NzZzdnV3RnSnpaMHJMQ3dxWXpZa0dGemF6ZGQxR2VwMGc0dks0Y3pXamx3bXhUd2ZBZz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.83/BizCrush_0.3.83_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "This update improves app security and reliability.",
-    "ko": "앱 보안과 안정성을 개선했습니다.",
-    "ja": "アプリのセキュリティと安定性を改善しました。",
-    "es": "Mejoramos la seguridad y la estabilidad de la aplicación.",
-    "fr": "Nous avons amélioré la sécurité et la stabilité de l’application.",
-    "de": "Wir haben die Sicherheit und Stabilität der App verbessert."
+    "en": "Improved microphone reconnection during recording on Windows, including support for audio interfaces with multiple input channels.",
+    "ko": "Windows에서 녹음 중 마이크 연결이 끊겼을 때 선택한 오디오 인터페이스와 입력 채널로 다시 연결하도록 개선했습니다.",
+    "ja": "Windowsで録音中にマイクの接続が切れた場合に、選択したオーディオインターフェイスと入力チャンネルで再接続できるよう改善しました。",
+    "es": "Mejoramos la reconexión del micrófono durante la grabación en Windows para conservar la interfaz de audio y el canal de entrada seleccionados.",
+    "fr": "Sous Windows, la reconnexion du microphone pendant un enregistrement conserve désormais l’interface audio et le canal d’entrée sélectionnés.",
+    "de": "Bei einer Unterbrechung der Mikrofonverbindung während der Aufnahme unter Windows bleiben das gewählte Audiointerface und der Eingangskanal beim erneuten Verbinden erhalten.",
+    "pt-BR": "Melhoramos a reconexão do microfone durante a gravação no Windows para manter a interface de áudio e o canal de entrada selecionados.",
+    "ru": "Улучшили повторное подключение микрофона во время записи в Windows с сохранением выбранного аудиоинтерфейса и входного канала.",
+    "zh-CN": "优化了 Windows 录音期间的麦克风重连功能，重连时会保留所选的音频接口和输入通道。"
   }
 }
