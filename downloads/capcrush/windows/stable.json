@@ -1,16 +1,16 @@
 {
-  "version": "1.1.8",
-  "build": 11,
+  "version": "1.1.9",
+  "build": 12,
   "channel": "windows-stable",
-  "notes": "The floating caption window now keeps all selected rows visible when you change the font size or vertical padding.\n",
+  "notes": "This update improves app security and reliability.\n",
   "platforms": {
     "windows-aarch64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.8/CapCrush_1.1.8_windows-aarch64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWnFteVo2K29oMVBiN3NZV0lHdFI2RHo1TmRHWER5UjVBZlhPMHZFeFRxV2h0OUVjVmRmTWZBeWtNQjFucU1KeFFBYzFyUkt0OVFQUzY5Zmg5eldLMmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE4OTg2CWZpbGU6Q2FwQ3J1c2hfMS4xLjhfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjgKWHV5Ni9WMXNuY1luaVg5OU82ZlhGSm5tL0hZR2xFS1JoZ0YwUUpXbm5MWUlaVDZnRG9nVzNIU2ZIWVc2RkpsYS9mdnZqZll5N1ZOcE84K0pCNUlhREE9PQo="
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.9/CapCrush_1.1.9_windows-aarch64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWnFjamFQYUV4QnU3WGorbEpUbUU4bTh4RHh1RElrQWlwN09tZXowWVExK1JmM3A2c1FmeXpqd3ZaR0NFb2plby9LSmdDWm5iek1YOUIxZ280TW9PTlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUyNzgxCWZpbGU6Q2FwQ3J1c2hfMS4xLjlfYXJtNjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjkKSmxIOVNXKys5ZjR3cFprbHEwak04bXJyS3VvNjFzeDVpWVN6RjlHNG1SY25MQjVqTU9kTmxVTGwzREY4ZDRhTGpGNlcyakV1RXRlOW0yRUZ5WXhFQlE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.8/CapCrush_1.1.8_windows-x86_64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWmlBd1lTdVFQUTloTWZFcEprdUc3aDdDclduTkhDd25keUZrc0Nva0c2ZzJ4cGVieHVML250dVBCaXlvMHYxQXdFVHFlamFlcFNpUEJRdU1DTW51NmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5MjI2CWZpbGU6Q2FwQ3J1c2hfMS4xLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS44Ck1UZ0UydUFSOXRGZWxERTNPTzBML1g0R3FhMEpEOFV2SDV0UEVhd2hCd3BCNncrOGV6aFBpUmNpZWdkK0Job0NVTmZoVjhiT1R0Z1ZDLzNoWVdSaENnPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-windows-v1.1.9/CapCrush_1.1.9_windows-x86_64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSRHhDcUI4R1JyWmdoNjlnUGF6UElSVHlrMkFTZEhDYkc3UWFaZyt5a3NkVC9rWlZTSkN4M1ZQRUZnWGR5QkdDWHN6ODJBQ0JHWFQrTVFlQU9HTEF5R3A1MW84TTlFZWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUzMjk0CWZpbGU6Q2FwQ3J1c2hfMS4xLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMS45ClZpcWN5MWdYM2h3MVZXK0hpMExLd01nc0d4eWljOHlJZndYNHhqcHVXSXRqR3M4dXRHcXNLTEhlVUNmS29ULzBZek8wYzFzNkVaY1Y3YkZmV3dFVEFnPT0K"
     }
   }
 }
