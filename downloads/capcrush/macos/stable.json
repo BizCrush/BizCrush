@@ -1,16 +1,16 @@
 {
-  "version": "1.1.8",
-  "build": 11,
+  "version": "1.1.9",
+  "build": 12,
   "channel": "macos-stable",
-  "notes": "The floating caption window now keeps all selected rows visible when you change the font size or vertical padding.\n",
+  "notes": "This update improves app security and reliability.\n",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.8/CapCrush_1.1.8_darwin-aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVThXNkdScGllK3B1WEkyZnJZOXV2ZVhNY3pTcGUxK0QzMmF6cC9NUzU4NFhmWDlJUklKRy82Vk82WmZ1RnZQM05uSGYzUHcxZmdYS2c4MGNLZTBQbmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE4NzgwCWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS44CmtmQ3YrQ3hGbFRNWldjWk52K0dOZGUzUnV3V3htTWFRZTc1SFEvajg5eE9IZG9BYzg0QXQ2enZWNFM3dVBjNUNVeDRRZzlFeTA5OXNkcklraUxiZ0FnPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.9/CapCrush_1.1.9_darwin-aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVTBDS05MK3IrZDhFajFxQXdYNUJPc1Uwd0FnTjluWlJ0UTVRZ1Jnd1htUVFvbG8zMVdqN3Z1SWFVMlkzM0l0TlFYc2IydE1rdFlhZWVkN0pwNlU3Z0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUyMDM5CWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS45CjZNVEdqTjJPWll2U1dTRTlQdHUvT0FYYXJBeXBDL0tUOFY5aTR4TmwwY1hxNVdnN2NlOUhTckdPU0VEOS9iejNpdDBYNXNhb0FiNkppNXhoWXZOT0FRPT0K"
     },
     "darwin-x86_64": {
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.8/CapCrush_1.1.8_darwin-x86_64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVTZOSy9kcTFQcHkyNEpYVGdwc25WKzJHNm13elB3TVFFbVgxREg3ZGlIQVlHQWVnNkdUd1F4SkJHL3ZCME1wZGkwYnd0MzJ0OE1lMFRpNzBtKzEzZHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5MDM1CWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS44CkVySVBwMTBEVnZIdUpXTSt2bG1qVzJsSytMK1ZrTUxzMUJoYXhWdjZiVXFBaC9sUGhiaDNJUHA2VHBGdlRVbDI3R3NzaE1NbUMzTFRCSlFGVTlvdUNBPT0K"
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/capcrush-macos-v1.1.9/CapCrush_1.1.9_darwin-x86_64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdFVFaUVZWktYVXhzN0JQQkNFcFZnWkd6MlUrYTBENkNTU3l6bUkxZ0FRcFN1U0JBUFRlOVNZcFgzWk5kMmxZeFJhcGRacmw0SHFUbmhZRWRadXFqVGVsZ3NuNWMvY2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUyMzk0CWZpbGU6Q2FwQ3J1c2guYXBwLnRhci5negl2ZXJzaW9uOjEuMS45CkdPTllMVFlMZy9pOE1UTGtyRzRZT0xvaHN5d0x2clVTUGRGWFk4RlZkdkluRlo1Ty9VTWE5dUdORFVkMS83SjNwVDJqWkNDMmZjY3dXMG5ZK2d0aER3PT0K"
     }
   }
 }
