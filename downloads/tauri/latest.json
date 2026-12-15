@@ -1,30 +1,30 @@
 {
-  "version": "0.3.84",
-  "notes": "On Windows, choose an input channel for each audio interface. If another app has exclusive access or the audio format is unavailable, BizCrush explains how to reconnect. Changes to the Windows sample rate require your approval.",
-  "pub_date": "2026-12-14T08:55:42.970465+00:00",
+  "version": "0.3.85",
+  "notes": "BizCrush now keeps retrying delayed recording uploads and finds recordings missing from the queue. When a file is delayed, you can see a summary from the live transcript first. The full recording updates it later while keeping your edits.",
+  "pub_date": "2026-12-15T08:08:22.739789+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBnVU5kRERVVnVNNDVWOUtubHNBZU1icVljZ2V6RUpMOXR0L1pIZk5hZEFUeVhUUmRXRWtiTW1RdEtFYXVGVzZFTy9IMEJsMjBuTHVNM0R0cUs5ZVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM2OTQ4CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg0X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODQKVGJ1TDFTMTE3OHFXRk9lTHVXRVBMbFRSUUNjWGlRQkpwbm5EbnVXWTZETGplOEEvU2JPZkE4UGFrWk41QkpzYXo4amlEOVJYZVR1TkgwOTRzYjk0Q2c9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.84/BizCrush-Tauri_0.3.84_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDVBS3pFS2RxRnZ1aGNHSnFaUzVGeUMxNlZjSTZlWDU5WHNmV0YxdndiRVJFcXBDL1lxNmU0MUFCUHJ6SnYyUFpVQlllbURCOFN0T25ETUcvMFJ2bUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE4OTQ4CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg1X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODUKNUljNGhWazRqRUNXTHh4WmlRczNyR2Q5K21MSHNxSjdpU2ozVjVNQmVqMWUzT05MTk9HU0JCTDhFZ2psYi94VjFHM1JpUUpDd0hlcCt5RitkeStNQXc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.85/BizCrush-Tauri_0.3.85_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC9rWE9ZbDQ0N2FRQlhWM2dFYmF0VkNWU203OWJjbExaWnA0eE1hdmFvVU9lYlNXNktGV0FEYWw5U3FJa2VNS0pvZ2JCOE1uamcrMVU1OThCQTllb3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4MTEzCWZpbGU6Qml6Q3J1c2hfMC4zLjg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODQKVE80SWkrSDQrVDIrYlUyd0IvbytIYjd5L3VIQlZHNmJ4U2o2YU93bEwrUTRPUHdScDZqbkg0Wk1aOWdBK3JQVkd6bVQwV3RDQUZlNGFjMmxxbGNkQ1E9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.84/BizCrush_0.3.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDg2em5RSzBOVy94aWx0SjRRY2d2RzRpaHZWNmNLYTNXV0xaRXpOZFpWeU1MeUhzcysrSDlBYzJtWmZVMGlDN1NEN2RHMWQraXBSMWZUT3NiNWRzUkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE5MjAwCWZpbGU6Qml6Q3J1c2hfMC4zLjg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODUKRHFCU01CVXU0S2lrSTlpakV2LzRBbU1RMGRMNWZ2TEhwb0NQM0JXSzVPK0FEUVlXaENoaWYzLzYyMzdNSGFBTUJsRVhSWXJYMjJNSUhoNkZIU0gvQkE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.85/BizCrush_0.3.85_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcCsvaEtCeG9Pb3ZvVVIxd2JCdmdTbi95WVlYVEhjbUNiOG4vOUtZSkZQeWw3UnRpNlloblZFRlQvM2h2YkN4eFNMdTU4Rmhpblo2ZnNjbGErM3NlMWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjM4NDk4CWZpbGU6Qml6Q3J1c2hfMC4zLjg0X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44NAp5YWN2THJucFQ4a0MrNjRHTGxicm9EYnlPbWtUWlN5c0JDZThYc2FVaXcwZjNCcDRhcXZ1TXFMNlVZR1F1TDlueEtiZjlxcXhPQnhDVmQ2aGY2ZFFCdz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.84/BizCrush_0.3.84_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBmb21lbHlXODJ6WXFRVGdUT09sZnhpWXNkOUk5SkY1S2dwTGRQMnY5N3FDcCswbTJRKzRlYzhHNEd5THZNUkVRVzk1QzZDR0RVL29uclNOQy9IZ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE5OTA4CWZpbGU6Qml6Q3J1c2hfMC4zLjg1X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44NQorZmYwS25GdHlQbkUxWGM0Wk1nZUNGK2xIdEZ4R1NIc1hpOUp2MndKRGRBRjJHdWtFREFya3hFbzlRL3EybkU2Q0E1VzA1bkh6OTVzOFplQStBSEdCZz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.85/BizCrush_0.3.85_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "On Windows, choose an input channel for each audio interface. If another app has exclusive access or the audio format is unavailable, BizCrush explains how to reconnect. Changes to the Windows sample rate require your approval.",
-    "ko": "Windows에서 오디오 인터페이스별로 입력 채널을 선택하고 기억할 수 있습니다. 다른 앱이 마이크를 독점하거나 오디오 형식을 사용할 수 없으면 재연결 방법을 안내합니다. Windows 샘플레이트는 동의할 때만 변경합니다.",
-    "ja": "Windowsでオーディオインターフェイスごとに入力チャンネルを選択して保存できます。マイクが他のアプリに占有されている場合や形式が使えない場合に再接続方法を案内します。サンプルレートの変更には確認が必要です。",
-    "de": "Unter Windows können Sie für jedes Audiointerface einen Eingangskanal wählen. Bei exklusiver Nutzung oder einem nicht verfügbaren Format zeigt BizCrush, wie Sie die Verbindung wiederherstellen. Die Abtastrate wird nur mit Ihrer Zustimmung geändert.",
-    "es": "En Windows puedes elegir un canal de entrada por interfaz de audio. Si otra aplicación usa el micrófono en exclusiva o el formato no está disponible, BizCrush te indica cómo reconectar. La frecuencia de muestreo solo cambia con tu aprobación.",
-    "fr": "Sous Windows, choisissez le canal d’entrée de chaque interface audio. BizCrush vous guide pour vous reconnecter si une autre application monopolise le micro ou si le format est indisponible. La fréquence d’échantillonnage ne change qu’avec votre accord.",
-    "pt-BR": "No Windows, escolha o canal de entrada de cada interface de áudio. Se outro aplicativo usar o microfone em modo exclusivo ou o formato estiver indisponível, o BizCrush mostra como reconectar. A taxa de amostragem só muda com sua aprovação.",
-    "ru": "В Windows можно выбрать входной канал для каждого аудиоинтерфейса. Если другое приложение заняло микрофон в монопольном режиме или формат недоступен, BizCrush подскажет, как восстановить подключение. Частота дискретизации меняется только с вашего согласия.",
-    "zh-CN": "在 Windows 上，可以为每个音频接口选择并保存输入通道。如果麦克风被其他应用独占或音频格式不可用，BizCrush 会提示如何重新连接。只有经你同意才会更改 Windows 采样率。"
+    "en": "BizCrush now keeps retrying delayed recording uploads and finds recordings missing from the queue. When a file is delayed, you can see a summary from the live transcript first. The full recording updates it later while keeping your edits.",
+    "ko": "녹음 전송이 지연되면 자동으로 재시도하고, 대기열에서 누락된 녹음도 찾아 복구합니다. 파일이 늦게 도착하면 실시간 전사로 먼저 요약하고, 정밀 전사가 끝나면 직접 수정한 내용을 보존하면서 요약을 갱신합니다.",
+    "ja": "録音の送信が遅れた場合は自動で再試行し、送信待ちから漏れた録音も復元します。ファイルの到着が遅い場合はリアルタイムの文字起こしから先に要約を表示し、録音の文字起こしが完了すると、手動の編集を保護しながら更新します。",
+    "de": "Verzögerte Uploads werden automatisch wiederholt und fehlende Aufnahmen in der Warteschlange wiederhergestellt. Bei Verzögerungen erscheint zuerst eine Zusammenfassung des Live-Transkripts. Das Transkript der Aufnahme aktualisiert sie später, wobei Ihre Änderungen erhalten bleiben.",
+    "fr": "Les envois retardés sont relancés automatiquement et les enregistrements oubliés dans la file sont récupérés. En attendant le fichier, un premier résumé est créé à partir de la transcription en direct. La transcription de l’enregistrement le met ensuite à jour en préservant vos modifications.",
+    "es": "Se reintenta automáticamente el envío de grabaciones y se recuperan las que faltan en la cola. Si el archivo se retrasa, primero se muestra un resumen de la transcripción en directo. La transcripción de la grabación lo actualiza después y conserva tus cambios.",
+    "pt-BR": "O envio de gravações é repetido automaticamente e as gravações ausentes da fila são recuperadas. Se o arquivo atrasar, você verá primeiro um resumo da transcrição ao vivo. A transcrição da gravação atualizará o resumo preservando suas edições.",
+    "ru": "Приложение автоматически повторяет отправку и восстанавливает записи, пропущенные в очереди. Если файл задерживается, сначала появится сводка по расшифровке в реальном времени. Когда расшифровка записи будет готова, сводка обновится с сохранением ваших правок.",
+    "zh-CN": "录音上传延迟时，应用会自动重试，并找回遗漏在队列之外的录音。如果文件迟迟未到，系统会先根据实时转写生成摘要，待录音转写完成后再更新摘要，并保留您的手动修改。"
   }
 }
