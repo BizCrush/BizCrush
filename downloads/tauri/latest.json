@@ -1,30 +1,30 @@
 {
-  "version": "0.3.85",
-  "notes": "BizCrush now keeps retrying delayed recording uploads and finds recordings missing from the queue. When a file is delayed, you can see a summary from the live transcript first. The full recording updates it later while keeping your edits.",
-  "pub_date": "2026-12-15T08:08:22.739789+00:00",
+  "version": "0.3.86",
+  "notes": "Opening playback options for a local audio file no longer triggers an unnecessary check for a meeting recording. Downloads are still available for meeting recordings.",
+  "pub_date": "2026-12-16T02:56:32.599130+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDVBS3pFS2RxRnZ1aGNHSnFaUzVGeUMxNlZjSTZlWDU5WHNmV0YxdndiRVJFcXBDL1lxNmU0MUFCUHJ6SnYyUFpVQlllbURCOFN0T25ETUcvMFJ2bUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE4OTQ4CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg1X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODUKNUljNGhWazRqRUNXTHh4WmlRczNyR2Q5K21MSHNxSjdpU2ozVjVNQmVqMWUzT05MTk9HU0JCTDhFZ2psYi94VjFHM1JpUUpDd0hlcCt5RitkeStNQXc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.85/BizCrush-Tauri_0.3.85_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHpGWmlJbnNQVDBRWmYxVHg2OU5kUWRjbWhRdEZhUGxnZXc5aEhrTjdtTW1aVWVoWXZVMFMraGF1elhZbC8vVGdlTXF5ZUcvV3V2dnF4cndQQzhLeWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg5MDQzCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg2X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODYKdzFJWS80RUhEbUZVbmhrbmlPTXNGdm4zZ29uMk9UMmhLcUN6dWhNeEF0YUtob1FraFdWaDNXbDVPcXhyUmdmWnBDdW1TK0hKc2lXV205d3YyNzljQXc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.86/BizCrush-Tauri_0.3.86_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDg2em5RSzBOVy94aWx0SjRRY2d2RzRpaHZWNmNLYTNXV0xaRXpOZFpWeU1MeUhzcysrSDlBYzJtWmZVMGlDN1NEN2RHMWQraXBSMWZUT3NiNWRzUkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE5MjAwCWZpbGU6Qml6Q3J1c2hfMC4zLjg1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODUKRHFCU01CVXU0S2lrSTlpakV2LzRBbU1RMGRMNWZ2TEhwb0NQM0JXSzVPK0FEUVlXaENoaWYzLzYyMzdNSGFBTUJsRVhSWXJYMjJNSUhoNkZIU0gvQkE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.85/BizCrush_0.3.85_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdWdm9oTkhGZi9CMjhkTi9CN3F0YzBuMURNeElCQUF1bjBnM3Rrc25XelhJTDltekhvUGtVQzZ4dkVtbS84UmJmL2Ywc29jYmE5c2VUV2RsWVV1QUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg5NzUwCWZpbGU6Qml6Q3J1c2hfMC4zLjg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODYKd0s4NkVjMUxNVEZTZUZhaENaT3NOTG5wUk9Gb0hjWS9qd2dpKzc2M3FDYk9xNldrRmE2bVZYRXRUcy9sbC9hWmFCeURzL096NjBmWitFOW1ZdkpOQWc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.86/BizCrush_0.3.86_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBmb21lbHlXODJ6WXFRVGdUT09sZnhpWXNkOUk5SkY1S2dwTGRQMnY5N3FDcCswbTJRKzRlYzhHNEd5THZNUkVRVzk1QzZDR0RVL29uclNOQy9IZ1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzE5OTA4CWZpbGU6Qml6Q3J1c2hfMC4zLjg1X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44NQorZmYwS25GdHlQbkUxWGM0Wk1nZUNGK2xIdEZ4R1NIc1hpOUp2MndKRGRBRjJHdWtFREFya3hFbzlRL3EybkU2Q0E1VzA1bkh6OTVzOFplQStBSEdCZz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.85/BizCrush_0.3.85_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC9YOURjQk10TG5ZWUs3VzE4OGZZUGptZU1LZjN1S1BPRWVxV0xvN29IOGt6SGRYWmRubUN1SkhOU1FwZGxoVk04cFcwSVJxUDdnRmROWUZyNGZhVHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg5MzkxCWZpbGU6Qml6Q3J1c2hfMC4zLjg2X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44NgpQNUtRQjhveHV1SEIxWkpsbEl0clU4KzNVb0daR1JHWlFoMEVGczNndzZvYVo2TmJGYWw3dmhuS05oVndpTXJOSElUMW1KcVl6WU1tVW9CU01sd2FBZz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.86/BizCrush_0.3.86_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "BizCrush now keeps retrying delayed recording uploads and finds recordings missing from the queue. When a file is delayed, you can see a summary from the live transcript first. The full recording updates it later while keeping your edits.",
-    "ko": "녹음 전송이 지연되면 자동으로 재시도하고, 대기열에서 누락된 녹음도 찾아 복구합니다. 파일이 늦게 도착하면 실시간 전사로 먼저 요약하고, 정밀 전사가 끝나면 직접 수정한 내용을 보존하면서 요약을 갱신합니다.",
-    "ja": "録音の送信が遅れた場合は自動で再試行し、送信待ちから漏れた録音も復元します。ファイルの到着が遅い場合はリアルタイムの文字起こしから先に要約を表示し、録音の文字起こしが完了すると、手動の編集を保護しながら更新します。",
-    "de": "Verzögerte Uploads werden automatisch wiederholt und fehlende Aufnahmen in der Warteschlange wiederhergestellt. Bei Verzögerungen erscheint zuerst eine Zusammenfassung des Live-Transkripts. Das Transkript der Aufnahme aktualisiert sie später, wobei Ihre Änderungen erhalten bleiben.",
-    "fr": "Les envois retardés sont relancés automatiquement et les enregistrements oubliés dans la file sont récupérés. En attendant le fichier, un premier résumé est créé à partir de la transcription en direct. La transcription de l’enregistrement le met ensuite à jour en préservant vos modifications.",
-    "es": "Se reintenta automáticamente el envío de grabaciones y se recuperan las que faltan en la cola. Si el archivo se retrasa, primero se muestra un resumen de la transcripción en directo. La transcripción de la grabación lo actualiza después y conserva tus cambios.",
-    "pt-BR": "O envio de gravações é repetido automaticamente e as gravações ausentes da fila são recuperadas. Se o arquivo atrasar, você verá primeiro um resumo da transcrição ao vivo. A transcrição da gravação atualizará o resumo preservando suas edições.",
-    "ru": "Приложение автоматически повторяет отправку и восстанавливает записи, пропущенные в очереди. Если файл задерживается, сначала появится сводка по расшифровке в реальном времени. Когда расшифровка записи будет готова, сводка обновится с сохранением ваших правок.",
-    "zh-CN": "录音上传延迟时，应用会自动重试，并找回遗漏在队列之外的录音。如果文件迟迟未到，系统会先根据实时转写生成摘要，待录音转写完成后再更新摘要，并保留您的手动修改。"
+    "en": "Opening playback options for a local audio file no longer triggers an unnecessary check for a meeting recording. Downloads are still available for meeting recordings.",
+    "ko": "기기에서 직접 연 오디오 파일의 재생 옵션을 열 때 불필요한 회의 녹음 조회로 오류가 발생하던 문제를 수정했습니다. 회의 녹음은 기존처럼 다운로드할 수 있습니다.",
+    "ja": "端末で直接開いた音声ファイルの再生オプションで、会議録音を不要に照会してエラーが発生する問題を修正しました。会議録音は引き続きダウンロードできます。",
+    "de": "Beim Öffnen der Wiedergabeoptionen für lokale Audiodateien entfällt die unnötige Abfrage nach einer Besprechungsaufnahme. Besprechungsaufnahmen können weiterhin heruntergeladen werden.",
+    "es": "Al abrir las opciones de reproducción de un archivo de audio local, ya no se consulta por error si existe una grabación de la reunión. Las grabaciones de reuniones se pueden seguir descargando.",
+    "fr": "Les options de lecture d’un fichier audio local ne lancent plus de recherche inutile d’un enregistrement de réunion. Le téléchargement des enregistrements de réunion reste disponible.",
+    "pt-BR": "Abrir as opções de reprodução de um arquivo de áudio local não dispara mais uma consulta desnecessária a uma gravação de reunião. As gravações de reuniões continuam disponíveis para download.",
+    "ru": "При открытии параметров воспроизведения локального аудиофайла приложение больше не ищет связанную запись встречи. Записи встреч по-прежнему можно скачивать.",
+    "zh-CN": "修复了打开本地音频文件的播放选项时因误查会议录音而出错的问题。会议录音仍可正常下载。"
   }
 }
