@@ -1,30 +1,30 @@
 {
-  "version": "0.3.86",
-  "notes": "Opening playback options for a local audio file no longer triggers an unnecessary check for a meeting recording. Downloads are still available for meeting recordings.",
-  "pub_date": "2026-12-16T02:56:32.599130+00:00",
+  "version": "0.3.87",
+  "notes": "BizCrush now retries the Slack connection check if the network briefly disconnects. We also improved recording playback and the presentation controls.",
+  "pub_date": "2026-12-17T05:44:24.675622+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHpGWmlJbnNQVDBRWmYxVHg2OU5kUWRjbWhRdEZhUGxnZXc5aEhrTjdtTW1aVWVoWXZVMFMraGF1elhZbC8vVGdlTXF5ZUcvV3V2dnF4cndQQzhLeWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg5MDQzCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg2X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODYKdzFJWS80RUhEbUZVbmhrbmlPTXNGdm4zZ29uMk9UMmhLcUN6dWhNeEF0YUtob1FraFdWaDNXbDVPcXhyUmdmWnBDdW1TK0hKc2lXV205d3YyNzljQXc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.86/BizCrush-Tauri_0.3.86_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDQrUnVXZm15cUNxOWFKWWk0K1dwczFhYlI0RHFVQUlScWQ3V2pNQ3ZSK0RQcGl5MVB0Q0syRzUyRlBvVWhYSUFnSlhYalFjOWNFQVVFS1ZmYjl3QndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgzNTExCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg3X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODcKWlZxSDJWOXJrcnNxWVZ0SjJQZGE3WUlBTTcvekJCa3QwdHYrcHplTkxpSUx3Y2tvaFc4QTVYTnZ3dXJ2S3YxL09OWG1xbTlPdVcweW0yRzI2RFVXQnc9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.87/BizCrush-Tauri_0.3.87_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdWdm9oTkhGZi9CMjhkTi9CN3F0YzBuMURNeElCQUF1bjBnM3Rrc25XelhJTDltekhvUGtVQzZ4dkVtbS84UmJmL2Ywc29jYmE5c2VUV2RsWVV1QUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg5NzUwCWZpbGU6Qml6Q3J1c2hfMC4zLjg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODYKd0s4NkVjMUxNVEZTZUZhaENaT3NOTG5wUk9Gb0hjWS9qd2dpKzc2M3FDYk9xNldrRmE2bVZYRXRUcy9sbC9hWmFCeURzL096NjBmWitFOW1ZdkpOQWc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.86/BizCrush_0.3.86_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcCtLOW56WnUyakFFM0tyL1QxN25LbVdOQVhRV29lQkkxUDhIMzVsRlNJR3FqS05TbkRVMXNqbjRRS1loOWJaalRzUFhyZTh5cmY3WmRaUEpFRm9qbndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg1MTM3CWZpbGU6Qml6Q3J1c2hfMC4zLjg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODcKT1JTL0RRZDRncHFDL0dUTjJTNWF0M213RHpxWVVad243aEpaOWlLeldDYTdHMmlMbzB0TGxKSmVGMi9Rb0tIelZJdHo0Z0NKNGsrY3YweVdIY0JNRFE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.87/BizCrush_0.3.87_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcC9YOURjQk10TG5ZWUs3VzE4OGZZUGptZU1LZjN1S1BPRWVxV0xvN29IOGt6SGRYWmRubUN1SkhOU1FwZGxoVk04cFcwSVJxUDdnRmROWUZyNGZhVHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg5MzkxCWZpbGU6Qml6Q3J1c2hfMC4zLjg2X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44NgpQNUtRQjhveHV1SEIxWkpsbEl0clU4KzNVb0daR1JHWlFoMEVGczNndzZvYVo2TmJGYWw3dmhuS05oVndpTXJOSElUMW1KcVl6WU1tVW9CU01sd2FBZz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.86/BizCrush_0.3.86_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDY1STN0N1BOTjBZWGpUL0dHVVNHS2xycDNEbW1senBFb2RYTnlsS2owK0Vqa042WHRKQ2tlS21GaXVCc1NlVjhDZWlJVHNONmpLS1BUMmtHaGE3bndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2MjA5CWZpbGU6Qml6Q3J1c2hfMC4zLjg3X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44NwowSHhzdlJUdy9mbTRKcUEvNWJyNTNNS2JSY0svMTFtM2NRc0xYUlBGdlE1T2VTc1RqUTRVR1orZ0RtTWt4alp4WWZuQ1ltNk5LWkw3V0JxNEh0T3BDZz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.87/BizCrush_0.3.87_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "Opening playback options for a local audio file no longer triggers an unnecessary check for a meeting recording. Downloads are still available for meeting recordings.",
-    "ko": "기기에서 직접 연 오디오 파일의 재생 옵션을 열 때 불필요한 회의 녹음 조회로 오류가 발생하던 문제를 수정했습니다. 회의 녹음은 기존처럼 다운로드할 수 있습니다.",
-    "ja": "端末で直接開いた音声ファイルの再生オプションで、会議録音を不要に照会してエラーが発生する問題を修正しました。会議録音は引き続きダウンロードできます。",
-    "de": "Beim Öffnen der Wiedergabeoptionen für lokale Audiodateien entfällt die unnötige Abfrage nach einer Besprechungsaufnahme. Besprechungsaufnahmen können weiterhin heruntergeladen werden.",
-    "es": "Al abrir las opciones de reproducción de un archivo de audio local, ya no se consulta por error si existe una grabación de la reunión. Las grabaciones de reuniones se pueden seguir descargando.",
-    "fr": "Les options de lecture d’un fichier audio local ne lancent plus de recherche inutile d’un enregistrement de réunion. Le téléchargement des enregistrements de réunion reste disponible.",
-    "pt-BR": "Abrir as opções de reprodução de um arquivo de áudio local não dispara mais uma consulta desnecessária a uma gravação de reunião. As gravações de reuniões continuam disponíveis para download.",
-    "ru": "При открытии параметров воспроизведения локального аудиофайла приложение больше не ищет связанную запись встречи. Записи встреч по-прежнему можно скачивать.",
-    "zh-CN": "修复了打开本地音频文件的播放选项时因误查会议录音而出错的问题。会议录音仍可正常下载。"
+    "en": "BizCrush now retries the Slack connection check if the network briefly disconnects. We also improved recording playback and the presentation controls.",
+    "ko": "네트워크가 잠시 끊겨도 Slack 연결 상태를 다시 확인합니다. 녹음 재생과 발표 화면 조작도 개선했습니다.",
+    "ja": "ネットワークが一時的に切れた場合、Slack の接続状態を再確認します。録音の再生とプレゼンテーションの操作性も改善しました。",
+    "de": "Bei kurzen Netzwerkausfällen prüft BizCrush die Slack-Verbindung erneut. Auch die Wiedergabe von Aufnahmen und die Präsentationssteuerung wurden verbessert.",
+    "es": "Si se interrumpe la red, BizCrush vuelve a comprobar la conexión con Slack. También mejoramos la reproducción de grabaciones y los controles de presentación.",
+    "fr": "Après une brève coupure réseau, BizCrush vérifie à nouveau la connexion à Slack. La lecture des enregistrements et les commandes de présentation ont également été améliorées.",
+    "pt-BR": "Se a rede cair por um instante, o BizCrush verifica novamente a conexão com o Slack. Também melhoramos a reprodução de gravações e os controles de apresentação.",
+    "ru": "После краткого сбоя сети BizCrush повторно проверяет подключение к Slack. Также улучшены воспроизведение записей и управление презентацией.",
+    "zh-CN": "网络短暂中断后，BizCrush 会重新检查 Slack 连接状态。我们还改进了录音播放和演示控件。"
   }
 }
