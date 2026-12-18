@@ -1,30 +1,30 @@
 {
-  "version": "0.3.87",
-  "notes": "BizCrush now retries the Slack connection check if the network briefly disconnects. We also improved recording playback and the presentation controls.",
-  "pub_date": "2026-12-17T05:44:24.675622+00:00",
+  "version": "0.3.88",
+  "notes": "Live captions stay more responsive during long recordings. We also reduced the risk of audio gaps when sound stops during microphone and system audio recording.",
+  "pub_date": "2026-12-18T04:13:23.644713+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDQrUnVXZm15cUNxOWFKWWk0K1dwczFhYlI0RHFVQUlScWQ3V2pNQ3ZSK0RQcGl5MVB0Q0syRzUyRlBvVWhYSUFnSlhYalFjOWNFQVVFS1ZmYjl3QndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgzNTExCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg3X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODcKWlZxSDJWOXJrcnNxWVZ0SjJQZGE3WUlBTTcvekJCa3QwdHYrcHplTkxpSUx3Y2tvaFc4QTVYTnZ3dXJ2S3YxL09OWG1xbTlPdVcweW0yRzI2RFVXQnc9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.87/BizCrush-Tauri_0.3.87_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDE5QVlFSkRWMVhNK1lVZWtiOElDT1NOSlFLTjRaa2tVbEJHd0lNaFpIMlJoTE13Wkh1TlZydVIzNTZUWFI1VWpaN2oxaG1JNElMSmg4Q0krVXpzRmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY2NDk2CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg4X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODgKNm9nZWtKd0JVdEt5TkJReWZRZk1ZVFVnUVp6WFQvZTRzaURJeUFaN0lESFI1eFI1WWRyT2dRTWh0Rks1YURZWGE4UjNvTjVsaW44eWs3WTN3WXdYQ1E9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.88/BizCrush-Tauri_0.3.88_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcCtLOW56WnUyakFFM0tyL1QxN25LbVdOQVhRV29lQkkxUDhIMzVsRlNJR3FqS05TbkRVMXNqbjRRS1loOWJaalRzUFhyZTh5cmY3WmRaUEpFRm9qbndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg1MTM3CWZpbGU6Qml6Q3J1c2hfMC4zLjg3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODcKT1JTL0RRZDRncHFDL0dUTjJTNWF0M213RHpxWVVad243aEpaOWlLeldDYTdHMmlMbzB0TGxKSmVGMi9Rb0tIelZJdHo0Z0NKNGsrY3YweVdIY0JNRFE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.87/BizCrush_0.3.87_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDkxdWVmaHEzdEtOSDhBTTRXVW9LbjBzQkFvNExieW04dUl6MDlWN1FVZDhJWXNLNllIWElidWhBWWloM043Tk5UNlNZY0I3NGZXZ0JFQ29hLzlDeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY2NjY1CWZpbGU6Qml6Q3J1c2hfMC4zLjg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODgKbFFNUVZ1RzdrbnhQdmx3TGppUWlUQmcrRzlQSFFHNGUwS3JrQW1RcFpPb2p6ZjBlc1VLeHdSM3pnWndrQ3A1d0c3bDc2ZTR2NDZ3cGwyQ0orVlFlRFE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.88/BizCrush_0.3.88_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDY1STN0N1BOTjBZWGpUL0dHVVNHS2xycDNEbW1senBFb2RYTnlsS2owK0Vqa042WHRKQ2tlS21GaXVCc1NlVjhDZWlJVHNONmpLS1BUMmtHaGE3bndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2MjA5CWZpbGU6Qml6Q3J1c2hfMC4zLjg3X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44NwowSHhzdlJUdy9mbTRKcUEvNWJyNTNNS2JSY0svMTFtM2NRc0xYUlBGdlE1T2VTc1RqUTRVR1orZ0RtTWt4alp4WWZuQ1ltNk5LWkw3V0JxNEh0T3BDZz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.87/BizCrush_0.3.87_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDN4MVVBTkFZU2ltcmsvbWFCUHhJTHZHZnA0VnpxVU5ZK01vWEVFSWpJQVd2SzlDU2pIaTgzOVA0L2ZrdEZDWU4zSDdYc0NHUk0wazFxbFBNZklPbXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3MDY2CWZpbGU6Qml6Q3J1c2hfMC4zLjg4X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44OApVSEpMcmJBcDZRRzNNS3VrWTRraHJubnFTa2xPM01JTmpGVnZZZVBhSHNMYndyUW5Jc09YYkV3THBoeUIzS28weXhlZEVIbDVJTWFIYkN2ekZrQWVCUT09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.88/BizCrush_0.3.88_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "BizCrush now retries the Slack connection check if the network briefly disconnects. We also improved recording playback and the presentation controls.",
-    "ko": "네트워크가 잠시 끊겨도 Slack 연결 상태를 다시 확인합니다. 녹음 재생과 발표 화면 조작도 개선했습니다.",
-    "ja": "ネットワークが一時的に切れた場合、Slack の接続状態を再確認します。録音の再生とプレゼンテーションの操作性も改善しました。",
-    "de": "Bei kurzen Netzwerkausfällen prüft BizCrush die Slack-Verbindung erneut. Auch die Wiedergabe von Aufnahmen und die Präsentationssteuerung wurden verbessert.",
-    "es": "Si se interrumpe la red, BizCrush vuelve a comprobar la conexión con Slack. También mejoramos la reproducción de grabaciones y los controles de presentación.",
-    "fr": "Après une brève coupure réseau, BizCrush vérifie à nouveau la connexion à Slack. La lecture des enregistrements et les commandes de présentation ont également été améliorées.",
-    "pt-BR": "Se a rede cair por um instante, o BizCrush verifica novamente a conexão com o Slack. Também melhoramos a reprodução de gravações e os controles de apresentação.",
-    "ru": "После краткого сбоя сети BizCrush повторно проверяет подключение к Slack. Также улучшены воспроизведение записей и управление презентацией.",
-    "zh-CN": "网络短暂中断后，BizCrush 会重新检查 Slack 连接状态。我们还改进了录音播放和演示控件。"
+    "en": "Live captions stay more responsive during long recordings. We also reduced the risk of audio gaps when sound stops during microphone and system audio recording.",
+    "ko": "긴 녹음에서도 실시간 자막이 더 부드럽게 표시됩니다. 마이크와 시스템 소리를 함께 녹음할 때 무음 구간에서 소리가 누락될 가능성도 줄였습니다.",
+    "ja": "長時間の録音でもリアルタイム字幕がよりスムーズに表示されます。マイクとシステム音声を同時に録音する際、無音区間で音声が欠落する可能性も低減しました。",
+    "de": "Bei langen Aufnahmen reagieren Live-Untertitel jetzt schneller. Wenn Mikrofon und Systemton gemeinsam aufgenommen werden, kommt es in stillen Passagen seltener zu Tonaussetzern.",
+    "fr": "Les sous-titres en direct sont plus fluides pendant les longs enregistrements. Lorsque le micro et le son du système sont enregistrés ensemble, les silences risquent moins de provoquer des coupures audio.",
+    "es": "Los subtítulos en directo se actualizan con mayor fluidez durante las grabaciones largas. También redujimos el riesgo de cortes durante los silencios al grabar el micrófono y el audio del sistema a la vez.",
+    "pt-BR": "As legendas ao vivo ficam mais fluidas em gravações longas. Também reduzimos o risco de cortes nos períodos de silêncio ao gravar o microfone e o áudio do sistema ao mesmo tempo.",
+    "ru": "Во время длительной записи субтитры обновляются плавнее. При одновременной записи микрофона и системного звука мы снизили риск пропусков звука в моменты тишины.",
+    "zh-CN": "长时间录音时，实时字幕显示更流畅。同时录制麦克风和系统声音时，静音期间出现音频丢失的风险也有所降低。"
   }
 }
