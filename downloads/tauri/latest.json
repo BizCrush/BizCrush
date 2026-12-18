@@ -1,30 +1,30 @@
 {
-  "version": "0.3.88",
-  "notes": "Live captions stay more responsive during long recordings. We also reduced the risk of audio gaps when sound stops during microphone and system audio recording.",
-  "pub_date": "2026-12-18T04:13:23.644713+00:00",
+  "version": "0.3.89",
+  "notes": "Fixed an issue where upcoming calendar meetings appeared as ended. The status now reflects when the bot is scheduled and when it joins.",
+  "pub_date": "2026-12-18T12:50:54.601613+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDE5QVlFSkRWMVhNK1lVZWtiOElDT1NOSlFLTjRaa2tVbEJHd0lNaFpIMlJoTE13Wkh1TlZydVIzNTZUWFI1VWpaN2oxaG1JNElMSmg4Q0krVXpzRmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY2NDk2CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg4X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODgKNm9nZWtKd0JVdEt5TkJReWZRZk1ZVFVnUVp6WFQvZTRzaURJeUFaN0lESFI1eFI1WWRyT2dRTWh0Rks1YURZWGE4UjNvTjVsaW44eWs3WTN3WXdYQ1E9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.88/BizCrush-Tauri_0.3.88_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDVoUDBrSUQvZmU3WWlsNHE4QnFLRmJIOHhNL2YyU1VaNzByeVRaSmdnRWVsdTdNNUhGS2dQK3Y4R3c1OElxbFpxMXFHTTBMYStSTENHOG9ZNks0OGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk3NDQ2CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg5X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODkKVUtuSlk1blg4UUZtVXVKOTVFdklibDlPdlBpZjJYNUxBenVzNDY5YjBZcjNVd1dsZnRyd0FQRjVYN0cvLzdUR2tCckljNisvNmV1SjR0cmE2QWVKQUE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.89/BizCrush-Tauri_0.3.89_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDkxdWVmaHEzdEtOSDhBTTRXVW9LbjBzQkFvNExieW04dUl6MDlWN1FVZDhJWXNLNllIWElidWhBWWloM043Tk5UNlNZY0I3NGZXZ0JFQ29hLzlDeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY2NjY1CWZpbGU6Qml6Q3J1c2hfMC4zLjg4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODgKbFFNUVZ1RzdrbnhQdmx3TGppUWlUQmcrRzlQSFFHNGUwS3JrQW1RcFpPb2p6ZjBlc1VLeHdSM3pnWndrQ3A1d0c3bDc2ZTR2NDZ3cGwyQ0orVlFlRFE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.88/BizCrush_0.3.88_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDRrVG9zaWY4bUY5Z1lUd1BTNEl1U3E4UWk3a1BlUFFoZDFHUUtJVVI5MW95bmZIY3dLS1ZRTllwN3JIdXA5U3pFOWtvWVNUdjRRU2k1ZDYxVlB6bWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk4MjE3CWZpbGU6Qml6Q3J1c2hfMC4zLjg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODkKR2VWQVNPV1ltSzBzSHhobWZlbHZVcWZyL0Z2b0NCOWowUlMyQkZ1ZE53RWJZNEhyVmVEbW51L0YzUEtTTHdZUFQ2TmJ3anAzZjAzeEplbUJPbHAvQkE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.89/BizCrush_0.3.89_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDN4MVVBTkFZU2ltcmsvbWFCUHhJTHZHZnA0VnpxVU5ZK01vWEVFSWpJQVd2SzlDU2pIaTgzOVA0L2ZrdEZDWU4zSDdYc0NHUk0wazFxbFBNZklPbXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY3MDY2CWZpbGU6Qml6Q3J1c2hfMC4zLjg4X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44OApVSEpMcmJBcDZRRzNNS3VrWTRraHJubnFTa2xPM01JTmpGVnZZZVBhSHNMYndyUW5Jc09YYkV3THBoeUIzS28weXhlZEVIbDVJTWFIYkN2ekZrQWVCUT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.88/BizCrush_0.3.88_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcCtnUUNCRWc0cnUycXpiWjhYUzV3S0R6ckhzK05EdUI1V09CdHRtV01oTFluQmRxdUc2cFc0WU9lQTFPWkxodXBOUlBQWTFZZkJhdTlDSFVXSmlKL0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk3NzkwCWZpbGU6Qml6Q3J1c2hfMC4zLjg5X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44OQpTVFF2eXpmREZKNWJvbWVwSDZuVzM3Uk9UUDNTaW5kZ2ppQmNFTUJHT21IRnpOVlZ5d1RlSlFSZWQ2MkFDWGdJUGpGMGg2bjRRU0tsTmdUOVdpOE5CQT09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.89/BizCrush_0.3.89_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "Live captions stay more responsive during long recordings. We also reduced the risk of audio gaps when sound stops during microphone and system audio recording.",
-    "ko": "긴 녹음에서도 실시간 자막이 더 부드럽게 표시됩니다. 마이크와 시스템 소리를 함께 녹음할 때 무음 구간에서 소리가 누락될 가능성도 줄였습니다.",
-    "ja": "長時間の録音でもリアルタイム字幕がよりスムーズに表示されます。マイクとシステム音声を同時に録音する際、無音区間で音声が欠落する可能性も低減しました。",
-    "de": "Bei langen Aufnahmen reagieren Live-Untertitel jetzt schneller. Wenn Mikrofon und Systemton gemeinsam aufgenommen werden, kommt es in stillen Passagen seltener zu Tonaussetzern.",
-    "fr": "Les sous-titres en direct sont plus fluides pendant les longs enregistrements. Lorsque le micro et le son du système sont enregistrés ensemble, les silences risquent moins de provoquer des coupures audio.",
-    "es": "Los subtítulos en directo se actualizan con mayor fluidez durante las grabaciones largas. También redujimos el riesgo de cortes durante los silencios al grabar el micrófono y el audio del sistema a la vez.",
-    "pt-BR": "As legendas ao vivo ficam mais fluidas em gravações longas. Também reduzimos o risco de cortes nos períodos de silêncio ao gravar o microfone e o áudio do sistema ao mesmo tempo.",
-    "ru": "Во время длительной записи субтитры обновляются плавнее. При одновременной записи микрофона и системного звука мы снизили риск пропусков звука в моменты тишины.",
-    "zh-CN": "长时间录音时，实时字幕显示更流畅。同时录制麦克风和系统声音时，静音期间出现音频丢失的风险也有所降低。"
+    "en": "Fixed an issue where upcoming calendar meetings appeared as ended. The status now reflects when the bot is scheduled and when it joins.",
+    "ko": "시작 전인 캘린더 회의가 종료로 표시되던 문제를 수정했습니다. 봇의 예약과 입장 상태를 구분해 표시합니다.",
+    "ja": "開始前のカレンダー会議が終了済みと表示される問題を修正しました。ボットの参加予定と参加済みの状態を区別して表示します。",
+    "de": "Bevorstehende Kalendertermine wurden fälschlich als beendet angezeigt. Der Status zeigt jetzt an, ob der Bot eingeplant oder bereits beigetreten ist.",
+    "fr": "Les réunions à venir du calendrier ne sont plus indiquées comme terminées. Le statut précise si le bot est attendu ou s’il a déjà rejoint la réunion.",
+    "es": "Las reuniones futuras del calendario ya no aparecen como finalizadas. El estado indica si el bot está programado o si ya se ha unido.",
+    "pt-BR": "As próximas reuniões do calendário não aparecem mais como encerradas. O status indica se o bot está agendado ou se já entrou na reunião.",
+    "ru": "Предстоящие встречи из календаря больше не отображаются как завершённые. Статус показывает, запланировано ли подключение бота или он уже присоединился.",
+    "zh-CN": "修复了日历中尚未开始的会议被显示为已结束的问题。现在可以区分机器人已预约和已加入的状态。"
   }
 }
