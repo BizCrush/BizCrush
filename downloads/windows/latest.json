@@ -1,11 +1,12 @@
 {
-  "version": "0.28.47",
-  "build_date": "2026-11-17T01:36:52Z",
+  "version": "0.3.89",
+  "build_date": "2026-12-21T05:57:14Z",
   "platform": "Windows",
-  "download_url": "https://github.com/BizCrush/BizCrush/releases/download/v0.28.47/BizCrush-Setup-0.28.47.exe",
-  "file_size": "73.83 MB",
-  "release_notes_url": "https://bizcrush.github.io/BizCrush/releases/windows/0.28.47.html",
+  "download_url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.89-flutter-win/BizCrush_0.3.89_x64-setup.exe",
+  "file_size": "16.50 MB",
+  "release_notes_url": "https://bizcrush.github.io/BizCrush/releases/windows/0.3.89.html",
   "critical_update": false,
   "min_required_version": "",
-  "force_update_message": ""
+  "force_update_message": "",
+  "sha256": "09c5b5c0fc317f7df4b0d28baff832af1566b4bb4d85842afadb968fb629fa0c"
 }
