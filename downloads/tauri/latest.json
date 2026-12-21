@@ -1,30 +1,30 @@
 {
-  "version": "0.3.89",
-  "notes": "Fixed an issue where upcoming calendar meetings appeared as ended. The status now reflects when the bot is scheduled and when it joins.",
-  "pub_date": "2026-12-18T12:50:54.601613+00:00",
+  "version": "0.3.90",
+  "notes": "Improved diagnostics for layout warnings and meeting access timeouts.",
+  "pub_date": "2026-12-21T07:49:49.661354+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDVoUDBrSUQvZmU3WWlsNHE4QnFLRmJIOHhNL2YyU1VaNzByeVRaSmdnRWVsdTdNNUhGS2dQK3Y4R3c1OElxbFpxMXFHTTBMYStSTENHOG9ZNks0OGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk3NDQ2CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjg5X2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuODkKVUtuSlk1blg4UUZtVXVKOTVFdklibDlPdlBpZjJYNUxBenVzNDY5YjBZcjNVd1dsZnRyd0FQRjVYN0cvLzdUR2tCckljNisvNmV1SjR0cmE2QWVKQUE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.89/BizCrush-Tauri_0.3.89_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBRNHY0ekg0a2dGZFl6cDR0YnloTGdibkt5M2N4QUZnT29nY3gzRzhhb2VwcUVqcGZOZ1dMeWk0QlRhRWx6L0pmY21BTWh1V2tIQ0JQM2JIbTkyL2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3NjY5CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjkwX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuOTAKWEFCRU5QZkpPWmYyZTI0OGswZU1kaWFsRFRVd0ZSY214L0tzTlVYYUVqOGp1TDZJL1NsVjA3VzF0N2gyQ0hMUGh1ODJYN2FZTUtGd1cycjdEam9zQ2c9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.90/BizCrush-Tauri_0.3.90_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDRrVG9zaWY4bUY5Z1lUd1BTNEl1U3E4UWk3a1BlUFFoZDFHUUtJVVI5MW95bmZIY3dLS1ZRTllwN3JIdXA5U3pFOWtvWVNUdjRRU2k1ZDYxVlB6bWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk4MjE3CWZpbGU6Qml6Q3J1c2hfMC4zLjg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuODkKR2VWQVNPV1ltSzBzSHhobWZlbHZVcWZyL0Z2b0NCOWowUlMyQkZ1ZE53RWJZNEhyVmVEbW51L0YzUEtTTHdZUFQ2TmJ3anAzZjAzeEplbUJPbHAvQkE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.89/BizCrush_0.3.89_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDh6cG9FR2dDL1N0NU5mWldtVjBWdks1T0RzdFVHcWhnTmFkeGI1VUc1Rit4YXFSWUNQQUVmelJVc3R6MXFobEZ6d3UzQ2lGTVI4MTJHOCtYTzNJRlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM4NTcxCWZpbGU6Qml6Q3J1c2hfMC4zLjkwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOTAKckgrRjVGODN0aVhPeWFnMUJOclhZUDJIaWhuUXI1VGVPU0FtVHAzOE0vRDJnUk5PdjRzbGFaQmZzR3FrMmdrdDNsVUJySjNUV3ZEMW9ZY3I0Q3ZTQ2c9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.90/BizCrush_0.3.90_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcCtnUUNCRWc0cnUycXpiWjhYUzV3S0R6ckhzK05EdUI1V09CdHRtV01oTFluQmRxdUc2cFc0WU9lQTFPWkxodXBOUlBQWTFZZkJhdTlDSFVXSmlKL0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk3NzkwCWZpbGU6Qml6Q3J1c2hfMC4zLjg5X2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy44OQpTVFF2eXpmREZKNWJvbWVwSDZuVzM3Uk9UUDNTaW5kZ2ppQmNFTUJHT21IRnpOVlZ5d1RlSlFSZWQ2MkFDWGdJUGpGMGg2bjRRU0tsTmdUOVdpOE5CQT09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.89/BizCrush_0.3.89_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBJZXhIQXBhSXpYb2ZmN2FoSytwRTRRMlNQZFNrL1hlT1NPRHNqTTQ1clFRUWJpZFRET0tPWXl1ZkRDZmdoc3dUMnkzY2k5a25zTUZLc2VHNVNicmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM5MzA2CWZpbGU6Qml6Q3J1c2hfMC4zLjkwX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy45MApoM3JSdXlKZk9FMDhUaUFmRHZmL1NFa09vY0loZk5lTE5ORUpPQjhFWGlIc2xNclZHSzZNcGNDK2Vsdnd4YkxReFpId1hJaEl4WlBOem9GSzNLMnNDdz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.90/BizCrush_0.3.90_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "Fixed an issue where upcoming calendar meetings appeared as ended. The status now reflects when the bot is scheduled and when it joins.",
-    "ko": "시작 전인 캘린더 회의가 종료로 표시되던 문제를 수정했습니다. 봇의 예약과 입장 상태를 구분해 표시합니다.",
-    "ja": "開始前のカレンダー会議が終了済みと表示される問題を修正しました。ボットの参加予定と参加済みの状態を区別して表示します。",
-    "de": "Bevorstehende Kalendertermine wurden fälschlich als beendet angezeigt. Der Status zeigt jetzt an, ob der Bot eingeplant oder bereits beigetreten ist.",
-    "fr": "Les réunions à venir du calendrier ne sont plus indiquées comme terminées. Le statut précise si le bot est attendu ou s’il a déjà rejoint la réunion.",
-    "es": "Las reuniones futuras del calendario ya no aparecen como finalizadas. El estado indica si el bot está programado o si ya se ha unido.",
-    "pt-BR": "As próximas reuniões do calendário não aparecem mais como encerradas. O status indica se o bot está agendado ou se já entrou na reunião.",
-    "ru": "Предстоящие встречи из календаря больше не отображаются как завершённые. Статус показывает, запланировано ли подключение бота или он уже присоединился.",
-    "zh-CN": "修复了日历中尚未开始的会议被显示为已结束的问题。现在可以区分机器人已预约和已加入的状态。"
+    "en": "Improved diagnostics for layout warnings and meeting access timeouts.",
+    "ko": "화면 크기 변경 경고와 회의 접근 상태 조회 지연의 원인을 파악할 수 있도록 진단 정보를 개선했습니다.",
+    "ja": "画面レイアウトの警告と会議へのアクセス確認のタイムアウトに関する診断を改善しました。",
+    "zh-CN": "改进了界面布局警告和会议访问检查超时的诊断。",
+    "de": "Verbesserte Diagnose bei Layoutwarnungen und Zeitüberschreitungen der Zugriffsprüfung.",
+    "es": "Mejoramos el diagnóstico de avisos de diseño y tiempos de espera al comprobar el acceso a reuniones.",
+    "fr": "Amélioration du diagnostic des alertes de mise en page et des délais de vérification de l’accès aux réunions.",
+    "pt-BR": "Melhoramos o diagnóstico de avisos de layout e de atrasos na verificação do acesso a reuniões.",
+    "ru": "Улучшена диагностика проблем с макетом и задержек при проверке доступа к встречам."
   }
 }
