@@ -1,30 +1,30 @@
 {
-  "version": "0.3.90",
-  "notes": "Improved diagnostics for layout warnings and meeting access timeouts.",
-  "pub_date": "2026-12-21T07:49:49.661354+00:00",
+  "version": "0.3.91",
+  "notes": "Profile IDs are checked before saving. If a connection fails temporarily before an attachment starts uploading, the app retries once.",
+  "pub_date": "2026-12-22T17:04:52.611018+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBRNHY0ekg0a2dGZFl6cDR0YnloTGdibkt5M2N4QUZnT29nY3gzRzhhb2VwcUVqcGZOZ1dMeWk0QlRhRWx6L0pmY21BTWh1V2tIQ0JQM2JIbTkyL2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM3NjY5CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjkwX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuOTAKWEFCRU5QZkpPWmYyZTI0OGswZU1kaWFsRFRVd0ZSY214L0tzTlVYYUVqOGp1TDZJL1NsVjA3VzF0N2gyQ0hMUGh1ODJYN2FZTUtGd1cycjdEam9zQ2c9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.90/BizCrush-Tauri_0.3.90_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDY5ZUpnRC9qbVFoN2VkUk9qQXpkSzE2YmxEeUhWMldyakh0TVBCZEI4ZTYvN0pOcExBMis4K1VheCt2L3l4UHRvN1ljelNpQzd5SzltQ3lWazRzV2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4NDA5CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjkxX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuOTEKOWIxU2xNVEZ2WG1vVDd0cjJsV2ZDMEllQUEvdk5CSmRtQkdzZ2FCVmF0ZDhtR0laaU42R3pVU0M3cE1PbzRZK3pMSHV0eHk5WTBHdWFCK1pLZlVpREE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.91/BizCrush-Tauri_0.3.91_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDh6cG9FR2dDL1N0NU5mWldtVjBWdks1T0RzdFVHcWhnTmFkeGI1VUc1Rit4YXFSWUNQQUVmelJVc3R6MXFobEZ6d3UzQ2lGTVI4MTJHOCtYTzNJRlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM4NTcxCWZpbGU6Qml6Q3J1c2hfMC4zLjkwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOTAKckgrRjVGODN0aVhPeWFnMUJOclhZUDJIaWhuUXI1VGVPU0FtVHAzOE0vRDJnUk5PdjRzbGFaQmZzR3FrMmdrdDNsVUJySjNUV3ZEMW9ZY3I0Q3ZTQ2c9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.90/BizCrush_0.3.90_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDh3T2dWZ1NiblNNdWVjSjc4RnBRTnVHejRpakNtQnArU0RmdjcxT2J3bXpIcWppd2tuQVdldUVpM0VMcktHVzAvdjBPQUcyVElNcW9kMjhVOGdISmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4NTY5CWZpbGU6Qml6Q3J1c2hfMC4zLjkxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOTEKVDVjUDVuZ3FveVhOaGROT1R0c0JRdEZ6enppYy94aWdjT0hGZTlsY2M4VUNnZW11RzZDYTFia2NzRmpQWkJ0UjJtYjVSYk9naXRja0R5U1N4Y3lXQ0E9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.91/BizCrush_0.3.91_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDBJZXhIQXBhSXpYb2ZmN2FoSytwRTRRMlNQZFNrL1hlT1NPRHNqTTQ1clFRUWJpZFRET0tPWXl1ZkRDZmdoc3dUMnkzY2k5a25zTUZLc2VHNVNicmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODM5MzA2CWZpbGU6Qml6Q3J1c2hfMC4zLjkwX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy45MApoM3JSdXlKZk9FMDhUaUFmRHZmL1NFa09vY0loZk5lTE5ORUpPQjhFWGlIc2xNclZHSzZNcGNDK2Vsdnd4YkxReFpId1hJaEl4WlBOem9GSzNLMnNDdz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.90/BizCrush_0.3.90_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdrWnczNTFlV3hVemxLbnpsakpmSHBnYjMzeHdNN0ZqMGVPUUVwM09TQmx6QVBMN1lZY0FDQmRsUUdEaUlDTXR0M09sNS9DUUVwL0Jld0JVUEpWVVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU5MDM1CWZpbGU6Qml6Q3J1c2hfMC4zLjkxX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy45MQplTUI3dXRWZGk1S2RSdjlMN2JUeWNHbEc3T2pHV0R1RmJwOTZ5N0lkZXhxSVowOVduNkM0UnFPcGZPVUtKLzZWdlJZNjdmbEMzRGJheGZIbjRkc0tCZz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.91/BizCrush_0.3.91_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "en": "Improved diagnostics for layout warnings and meeting access timeouts.",
-    "ko": "화면 크기 변경 경고와 회의 접근 상태 조회 지연의 원인을 파악할 수 있도록 진단 정보를 개선했습니다.",
-    "ja": "画面レイアウトの警告と会議へのアクセス確認のタイムアウトに関する診断を改善しました。",
-    "zh-CN": "改进了界面布局警告和会议访问检查超时的诊断。",
-    "de": "Verbesserte Diagnose bei Layoutwarnungen und Zeitüberschreitungen der Zugriffsprüfung.",
-    "es": "Mejoramos el diagnóstico de avisos de diseño y tiempos de espera al comprobar el acceso a reuniones.",
-    "fr": "Amélioration du diagnostic des alertes de mise en page et des délais de vérification de l’accès aux réunions.",
-    "pt-BR": "Melhoramos o diagnóstico de avisos de layout e de atrasos na verificação do acesso a reuniões.",
-    "ru": "Улучшена диагностика проблем с макетом и задержек при проверке доступа к встречам."
+    "ko": "저장 전에 프로필 ID 형식을 확인하고, 첨부 파일 전송 시작 전 일시적인 연결 오류가 발생하면 한 번 다시 시도합니다.",
+    "en": "Profile IDs are checked before saving. If a connection fails temporarily before an attachment starts uploading, the app retries once.",
+    "de": "Profil-IDs werden vor dem Speichern geprüft. Bei einem vorübergehenden Verbindungsfehler vor dem Hochladen eines Anhangs versucht die App es einmal erneut.",
+    "es": "Se comprueba el ID de perfil antes de guardarlo. Si la conexión falla temporalmente antes de subir un archivo adjunto, la aplicación lo intenta una vez más.",
+    "fr": "L’identifiant du profil est vérifié avant l’enregistrement. En cas de problème de connexion temporaire avant l’envoi d’une pièce jointe, l’application réessaie une fois.",
+    "ja": "保存前にプロフィールIDの形式を確認します。添付ファイルの送信開始前に一時的な接続エラーが発生した場合は、1回だけ再試行します。",
+    "pt-BR": "O ID do perfil é verificado antes de salvar. Se a conexão falhar temporariamente antes do envio de um anexo, o app tenta mais uma vez.",
+    "ru": "Идентификатор профиля проверяется перед сохранением. При временном сбое подключения до начала отправки вложения приложение повторит попытку один раз.",
+    "zh-CN": "保存前会检查个人资料 ID 格式。如果在开始上传附件前出现临时连接错误，应用会重试一次。"
   }
 }
