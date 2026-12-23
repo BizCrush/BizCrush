@@ -1,30 +1,30 @@
 {
-  "version": "0.3.91",
-  "notes": "Profile IDs are checked before saving. If a connection fails temporarily before an attachment starts uploading, the app retries once.",
-  "pub_date": "2026-12-22T17:04:52.611018+00:00",
+  "version": "0.3.92",
+  "notes": "The transcript keeps your place more reliably when you resize text or finish a long recording. The app retries interrupted reads when you return.",
+  "pub_date": "2026-12-23T17:32:09.593626+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDY5ZUpnRC9qbVFoN2VkUk9qQXpkSzE2YmxEeUhWMldyakh0TVBCZEI4ZTYvN0pOcExBMis4K1VheCt2L3l4UHRvN1ljelNpQzd5SzltQ3lWazRzV2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4NDA5CWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjkxX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuOTEKOWIxU2xNVEZ2WG1vVDd0cjJsV2ZDMEllQUEvdk5CSmRtQkdzZ2FCVmF0ZDhtR0laaU42R3pVU0M3cE1PbzRZK3pMSHV0eHk5WTBHdWFCK1pLZlVpREE9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.91/BizCrush-Tauri_0.3.91_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDFkSHRMY1pvelF4SnRlejZpUlhyRCtJY1lKZTExL1I2NFZwTGJteCtXcHJFdkhuNnA3UmxoQ3ZSS1B0L1paZjVxUGkveWpwZEM5YjRoZlhhU0tZREEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ2MzMzCWZpbGU6Qml6Q3J1c2gtVGF1cmlfMC4zLjkyX2Rhcndpbi1hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuOTIKSFhoalpQS3Y4VVBDSDdDcVorVTNaWUZxdTVYVDdvUXpmc0JKSWZMRW9VZ2I0ZGhXdFhadDZpYi8wbHBjc0tBUC9IS0RSbTlnMjhOcXVhbnhtMXYwQUE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.92/BizCrush-Tauri_0.3.92_darwin-aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDh3T2dWZ1NiblNNdWVjSjc4RnBRTnVHejRpakNtQnArU0RmdjcxT2J3bXpIcWppd2tuQVdldUVpM0VMcktHVzAvdjBPQUcyVElNcW9kMjhVOGdISmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU4NTY5CWZpbGU6Qml6Q3J1c2hfMC4zLjkxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOTEKVDVjUDVuZ3FveVhOaGROT1R0c0JRdEZ6enppYy94aWdjT0hGZTlsY2M4VUNnZW11RzZDYTFia2NzRmpQWkJ0UjJtYjVSYk9naXRja0R5U1N4Y3lXQ0E9PQo=",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.91/BizCrush_0.3.91_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDllcjFrR0Q2QUx2QlVkNjM4am1XOGFuWjd0NUU1bzlURGJDRUlwckZpVnExTGo1M2Q3Y2VlUCtod2tMWlB2N2ZkOHBXR3gwdUhSVk1VQ3N4alVYUmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ3MDA3CWZpbGU6Qml6Q3J1c2hfMC4zLjkyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjMuOTIKbDV4MERTWWVWR0hlUFZ0Yjl4bHh3QWNSSzA2OGdpTXlyWW44aDcrZ0R6b21VOWVvdDFnclJnNDNVbk4wNW5EejVNMWkvNGRSdVVZcUtTOGtwT2QrRFE9PQo=",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.92/BizCrush_0.3.92_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcHdrWnczNTFlV3hVemxLbnpsakpmSHBnYjMzeHdNN0ZqMGVPUUVwM09TQmx6QVBMN1lZY0FDQmRsUUdEaUlDTXR0M09sNS9DUUVwL0Jld0JVUEpWVVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU5MDM1CWZpbGU6Qml6Q3J1c2hfMC4zLjkxX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy45MQplTUI3dXRWZGk1S2RSdjlMN2JUeWNHbEc3T2pHV0R1RmJwOTZ5N0lkZXhxSVowOVduNkM0UnFPcGZPVUtKLzZWdlJZNjdmbEMzRGJheGZIbjRkc0tCZz09Cg==",
-      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.91/BizCrush_0.3.91_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSY0Z0MUpxZVFWcDZBMkl6SXhTRCtJOEkvYXpDNFVMT2hrVG5IUWhqZjQ1NzkvT2ZiWGQxL3c2aFNac09yK1pvclp0OFd2WkFxMlE1aVNWM3hrRkNoa2RpTlJaY1oxbndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDQ2Njc3CWZpbGU6Qml6Q3J1c2hfMC4zLjkyX2FybTY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy45MgpqNTJTNDlqNTEySlR1amJhaXZxa21wU25WQmM0SkdacjBLczM0eHNyd2J4ZFEwbWNobnhKZkZNWlRWYUdWcE5kdHdaSlZwTGMreWtic0dwSVh5eVRCZz09Cg==",
+      "url": "https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.92/BizCrush_0.3.92_arm64-setup.exe"
     }
   },
   "notes_i18n": {
-    "ko": "저장 전에 프로필 ID 형식을 확인하고, 첨부 파일 전송 시작 전 일시적인 연결 오류가 발생하면 한 번 다시 시도합니다.",
-    "en": "Profile IDs are checked before saving. If a connection fails temporarily before an attachment starts uploading, the app retries once.",
-    "de": "Profil-IDs werden vor dem Speichern geprüft. Bei einem vorübergehenden Verbindungsfehler vor dem Hochladen eines Anhangs versucht die App es einmal erneut.",
-    "es": "Se comprueba el ID de perfil antes de guardarlo. Si la conexión falla temporalmente antes de subir un archivo adjunto, la aplicación lo intenta una vez más.",
-    "fr": "L’identifiant du profil est vérifié avant l’enregistrement. En cas de problème de connexion temporaire avant l’envoi d’une pièce jointe, l’application réessaie une fois.",
-    "ja": "保存前にプロフィールIDの形式を確認します。添付ファイルの送信開始前に一時的な接続エラーが発生した場合は、1回だけ再試行します。",
-    "pt-BR": "O ID do perfil é verificado antes de salvar. Se a conexão falhar temporariamente antes do envio de um anexo, o app tenta mais uma vez.",
-    "ru": "Идентификатор профиля проверяется перед сохранением. При временном сбое подключения до начала отправки вложения приложение повторит попытку один раз.",
-    "zh-CN": "保存前会检查个人资料 ID 格式。如果在开始上传附件前出现临时连接错误，应用会重试一次。"
+    "ko": "긴 회의에서 자막 크기를 바꾸거나 녹음을 끝낼 때 읽던 위치를 더 안정적으로 유지합니다. 앱으로 돌아오면 중단된 조회를 다시 시도합니다.",
+    "en": "The transcript keeps your place more reliably when you resize text or finish a long recording. The app retries interrupted reads when you return.",
+    "de": "Beim Ändern der Textgröße und am Ende langer Aufnahmen bleibt die Leseposition im Transkript zuverlässiger erhalten. Beim Zurückkehren werden unterbrochene Abfragen erneut versucht.",
+    "es": "La transcripción conserva mejor la posición de lectura al cambiar el tamaño del texto o finalizar una grabación larga. Al volver a la aplicación, se reintentan las consultas interrumpidas.",
+    "fr": "La transcription conserve mieux votre position lorsque vous redimensionnez le texte ou terminez un long enregistrement. À votre retour, l’application relance les requêtes de lecture interrompues.",
+    "ja": "文字サイズの変更時や長時間の録音を終了したときに、文字起こしの表示位置をより安定して保ちます。アプリに戻ると中断したデータの取得を再試行します。",
+    "pt-BR": "A transcrição mantém melhor a posição de leitura ao redimensionar o texto ou encerrar uma gravação longa. Ao voltar ao aplicativo, as consultas interrompidas são retomadas.",
+    "ru": "При изменении размера текста и завершении долгой записи расшифровка точнее сохраняет место чтения. При возвращении в приложение прерванные запросы на чтение повторяются.",
+    "zh-CN": "调整字号或结束长时间录音时，转写文本能更稳定地保持阅读位置。返回应用时会重试中断的读取请求。"
   }
 }
