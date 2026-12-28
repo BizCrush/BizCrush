@@ -7,64 +7,56 @@
     <language>ko</language>
 
     <item>
-      <title>Version 0.28.34</title>
-      <sparkle:version>1426</sparkle:version>
-      <sparkle:shortVersionString>0.28.34</sparkle:shortVersionString>
+      <title>Version 0.3.92</title>
+      <sparkle:version>1427</sparkle:version>
+      <sparkle:shortVersionString>0.3.92</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description xml:lang="ko">
         <![CDATA[
-<h2>구글 미트 통역이 열렸어요</h2>
+<h2>새로워진 BizCrush 데스크톱</h2>
 <ul>
-<li><b>구글 미트 양방향 통역</b><br/>내 말은 상대 언어로 전해지고, 상대 말은 내 언어로 들려줘요. 🎧</li>
-<li><b>통역 설정이 쉬워졌어요</b><br/>준비부터 재연결까지 안내를 따라가기만 하면 돼요.</li>
-<li><b>실시간 음성 번역 듣기</b><br/>번역된 내용을 바로 음성으로 들을 수 있어요.</li>
-<li><b>회의 언어를 더 넓게</b><br/>말하는 언어를 최대 10개까지 지정할 수 있어요.</li>
-<li><b>기록 수정이 편해졌어요</b><br/>번역문만 직접 고쳐도 원문과 함께 그대로 남아요.</li>
+<li><b>새 앱으로 바뀌었어요</b><br/>앱 크기가 약 195MB에서 18MB로 줄었어요.</li>
+<li><b>로그인과 녹음은 그대로</b><br/>다시 로그인하지 않아도 되고, 기존 녹음도 그대로 들을 수 있어요.</li>
 </ul>
-<p><b>버그 수정</b></p>
+<p><b>처음 실행할 때</b></p>
 <ul>
-<li>회의 기록만 따로 삭제할 수 있고, 삭제 후 다시 채워지지 않아요</li>
-<li>자막에 원문 언어가 번역처럼 중복해서 보이던 문제를 고쳤어요</li>
-<li>일부 마이크에서 녹음이 무음으로 남던 문제를 해결했어요</li>
-<li>자료 파일 업로드가 더 안정적으로 되고 큰 발표 파일도 올릴 수 있어요</li>
+<li>마이크와 화면·시스템 오디오 녹음 권한을 한 번 다시 허용해 주세요.</li>
+<li>화면이 비어 보이면 앱을 종료(⌘Q)했다가 다시 열어 주세요.</li>
 </ul>
         ]]>
       </description>
       <description xml:lang="en">
         <![CDATA[
-<h2>Live interpretation for Google Meet</h2>
+<h2>The new BizCrush desktop app</h2>
 <ul>
-<li><b>Two-way Google Meet interpreting</b><br/>Your voice is spoken in their language, and you hear theirs privately.</li>
-<li><b>Guided interpreter setup</b><br/>Step-by-step setup and reminders get you connected, and reconnect on their own.</li>
-<li><b>Read-aloud live translation</b><br/>Finished translations are now spoken out loud in 60 languages.</li>
-<li><b>Dual subtitles on stage</b><br/>Two languages sit left and right with your slides in the center.</li>
-<li><b>Context files up to 200MB</b><br/>Large slide decks now upload for keyword and context extraction.</li>
+<li><b>A brand-new app</b><br/>The download is now about 18MB instead of 195MB.</li>
+<li><b>Your sign-in and recordings stay</b><br/>No need to sign in again, and your existing recordings still play.</li>
 </ul>
-<p><b>Bug fixes</b></p>
+<p><b>On first launch</b></p>
 <ul>
-<li>Dev and test builds no longer install unexpected updates on quit</li>
-<li>Recordings no longer go silent when an audio interface changes settings</li>
-<li>The original language no longer shows up as a duplicate translation row</li>
-<li>Clearing a transcript now appears above meeting deletion, so it's harder to tap by mistake</li>
+<li>Allow microphone and screen &amp; system audio recording once more.</li>
+<li>If the window looks empty, quit (⌘Q) and open the app again.</li>
 </ul>
         ]]>
       </description>
-      <pubDate>Tue, 13 Oct 2026 20:21:39 +0900</pubDate>
+      <pubDate>Mon, 28 Dec 2026 10:29:58 +0900</pubDate>
 
       <!-- ZIP for Sparkle auto-update (must be first) -->
       <enclosure
-        url="https://github.com/BizCrush/BizCrush/releases/download/v0.28.34/BizCrush-macOS-v0.28.34.zip"
-        sparkle:version="1426"
-        sparkle:shortVersionString="0.28.34"
-        sparkle:edSignature="vVnMQ8XGqbrm5ohzbZkuMpKbHrEWykctIstwUxocxwYHwW1qgvq68OCMwTqozCpl1/HdE4GuK9rkJiIm9NtuDQ=="
-        length="195395167"
+        url="https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.92-flutter-mac/BizCrush-macOS-v0.3.92.zip"
+        sparkle:version="1427"
+        sparkle:shortVersionString="0.3.92"
+        sparkle:edSignature="iK1q7x2pzns5DzOEN7Am228yLFjGWx2IjAb5LPkisJNxurK2bFotQpW+R7cKOKuK2Hdl6lSCyBf78oUHBGyeBQ=="
+        length="18263672"
         type="application/octet-stream"
       />
       <!-- DMG for manual download (Framer selects this) -->
       <enclosure
-        url="https://github.com/BizCrush/BizCrush/releases/download/v0.28.34/BizCrush-macOS-v0.28.34.dmg"
-        sparkle:version="1426"
-        sparkle:shortVersionString="0.28.34"
-        length="194585833"
+        url="https://github.com/BizCrush/BizCrush/releases/download/tauri-v0.3.92-flutter-mac/BizCrush-macOS-v0.3.92.dmg"
+        sparkle:version="1427"
+        sparkle:shortVersionString="0.3.92"
+        length="19599333"
         type="application/x-apple-diskimage"
       />
     </item>
